@@ -2788,15 +2788,6 @@ margin-bottom: 10px !important;
     color: var(--minimal_dark_color) !important;
 }
 
-.amw-nav-item._1-vlriAtKYDViAEunue4VO.Focusable.amw-on._2DpXjzK3WWsOtUWUrcuOG7 .amw-count {
-    opacity: 1 !important;
-}
-
-.amw-root .amw-side-note {
-    opacity: .8 !important;
-    color: var(--minimal_dark_installed_games) !important;
-}
-
 .amw-root .amw-rowtitle, .amw-root .amw-row .amw-rowdesc, .amw-root .amw-row .amw-rowpct {
     transition: .25s ease-out !important;
 }
@@ -2847,6 +2838,75 @@ margin-bottom: 10px !important;
 
 .amw-search:hover::before {
     background-color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-side {
+    background: var(--minimal_dark_blacker_alt) !important;
+}
+
+.amw-root .amw-nav-item.amw-on {
+    background: var(--minimal_dark_blacker) !important;
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-nav-item {
+    padding: 5px 4px 5px 12px;
+    transition: .25s ease-out !important;
+	color: var(--minimal_dark_topgrey) !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-nav-item.amw-on .amw-count {
+    opacity: 1 !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-navsep {
+    background: linear-gradient(90deg, var(--minimal_dark_color) 0%, rgba(26, 26, 26, 0) 75%, rgba(33, 33, 33, 0) 100%) !important;
+}
+
+.amw-root .amw-nav-item {
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-nav-item:hover {
+    background: var(--minimal_dark_blacker) !important;
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-nav-item .amw-count {
+	opacity: 1 !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-nav-item:hover .amw-count {
+    opacity: 1 !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-step {
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-step:hover:not(:disabled) {
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-row input.amw-spinfield {
+    transition: .25s ease-out !important;
+}
+
+.amw-root .amw-row:hover input.amw-spinfield {
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+button.amw-step[aria-label="Decrease"]:hover:not(:disabled) {
+    color: var(--minimal_dark_red2) !important;
     transition: .25s ease-out !important;
 }
 /* End Achievement Manager */
