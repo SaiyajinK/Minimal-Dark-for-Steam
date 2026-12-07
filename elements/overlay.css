@@ -808,7 +808,7 @@ button.DialogButton:enabled:active, button.DialogButton:enabled:active:hover, bu
     background: var(--minimal_dark_blacker_alt) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: 10px !important;
-    height: 4px !important;
+    height: 6px !important;
 }
 
 ._1xlfggpT8Cn4-EK9iJBdx8.eUBvTRJhZMBfITGCx_tBA {
