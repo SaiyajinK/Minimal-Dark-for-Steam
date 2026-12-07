@@ -1,7 +1,6 @@
 /* hltb plugin */
 .hltb-info {
     background: rgb(18 18 18 / 40%) !important;
-    backdrop-filter: blur(8px) !important;
     margin: 4px !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
@@ -36,5 +35,10 @@
 
 .hltb-info ul {
     padding: 0px  !important;
+}
+
+#hltb-for-millennium {
+    backdrop-filter: blur(8px) !important;
+    clip-path: inset(4.5px round var(--minimal_dark_corner)) !important;
 }
 /* end hltb plugin */
