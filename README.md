@@ -51,8 +51,8 @@
 | 🔝 Topbar | 20 |
 | 🧩 Various | 11 |
 | 🌍 Webkit | 15 |
-| 🎛️ Plugin | 1 |
-| **Total** | **143** |
+| 🎛️ Plugin | 2 |
+| **Total** | **144** |
 
 </p>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -1374,7 +1374,18 @@ _Visible_ :<br>
 
 <hr>
 
-### <ins># Plugin options</ins> (1) : 
+### <ins># Plugin options</ins> (2) : 
+
+<details><summary>Achievement Manager sidebar view :</summary><br>  
+
+_Default_ :<br>
+<img src="https://github.com/user-attachments/assets/5cc67a19-74ea-4103-8117-8daadc3ea30a"></p>
+
+_Large button_ :<br>
+<img src="https://github.com/user-attachments/assets/29e3deda-4b45-4568-a2b0-23929cd5f172"></p>
+
+_Small button_ :<br>
+<img src="https://github.com/user-attachments/assets/a50e9f75-b4bb-4ae4-952f-a115f732ad3b"></p></details>
 
 <details><summary>HLTB plugin size :</summary><br>  
 
