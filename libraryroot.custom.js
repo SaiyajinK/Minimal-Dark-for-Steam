@@ -508,3 +508,121 @@ import('./elements/options_preview.js')
         link.click();
     }, true);
 })();
+
+/* Indique sur le bouton Téléchargements lorsqu'un ou plusieurs téléchargements sont disponibles. */
+(() => {
+    "use strict";
+
+    clearInterval(globalThis.__mdDownloadsIndicatorTimer);
+    globalThis.__mdDownloadsIndicatorObserver?.disconnect?.();
+
+    const BUTTON_SELECTOR = ".ip-YZhijAMZcuRoXBGiye";
+    const ACTIVE_SELECTOR = "._2VtAqT03BpBsVdmxwptn9D";
+    const QUEUE_TEXT_SELECTOR = "._3wJnTtcTLEp0R7eQj_mK8Y";
+
+    function getDownloadState(button) {
+        let isActive = Boolean(button.querySelector(ACTIVE_SELECTOR));
+        let availableCount = 0;
+        let isPaused = false;
+        let usedStore = false;
+
+        try {
+            const store = window.downloadsStore;
+            if (store) {
+                usedStore = true;
+                const overview = store.LocalDownloadOverview;
+                if (overview && overview.update_appid && overview.update_appid !== 0 && !overview.paused) {
+                    isActive = true;
+                }
+
+                const queued = Array.isArray(store.QueuedTransfers) ? store.QueuedTransfers.length : 0;
+                const scheduled = Array.isArray(store.ScheduledTransfers) ? store.ScheduledTransfers.length : 0;
+                const unqueued = Array.isArray(store.UnqueuedTransfers) ? store.UnqueuedTransfers.length : 0;
+
+                availableCount = queued + scheduled + unqueued;
+                isPaused = Boolean(overview && overview.paused);
+            }
+        } catch {
+            usedStore = false;
+        }
+
+        if (!usedStore) {
+            const text = button.querySelector(QUEUE_TEXT_SELECTOR)?.textContent?.trim() || "";
+            const nums = text.match(/\d+/g);
+            if (nums && nums.length >= 2) {
+                availableCount = Math.max(0, parseInt(nums[1], 10) - parseInt(nums[0], 10));
+            } else if (nums && nums.length === 1) {
+                availableCount = parseInt(nums[0], 10);
+                isPaused = true;
+            }
+        }
+
+        return { isActive, availableCount, isPaused };
+    }
+
+    function updateButton() {
+        const button = document.querySelector(BUTTON_SELECTOR);
+        if (!button) return;
+
+        const { isActive, availableCount, isPaused } = getDownloadState(button);
+
+        if (!isActive && availableCount > 0) {
+            const countText = availableCount > 99 ? "99+" : String(availableCount);
+            const pausedText = isPaused ? "true" : "false";
+
+            if (button.dataset.mdDownloadsAvailable !== "true") {
+                button.dataset.mdDownloadsAvailable = "true";
+            }
+            if (button.dataset.mdDownloadsCount !== countText) {
+                button.dataset.mdDownloadsCount = countText;
+            }
+            if (button.dataset.mdDownloadsPaused !== pausedText) {
+                button.dataset.mdDownloadsPaused = pausedText;
+            }
+        } else {
+            if ("mdDownloadsAvailable" in button.dataset) {
+                delete button.dataset.mdDownloadsAvailable;
+            }
+            if ("mdDownloadsCount" in button.dataset) {
+                delete button.dataset.mdDownloadsCount;
+            }
+            if ("mdDownloadsPaused" in button.dataset) {
+                delete button.dataset.mdDownloadsPaused;
+            }
+        }
+    }
+
+    let rafScheduled = false;
+    const scheduleUpdate = () => {
+        if (rafScheduled) return;
+        rafScheduled = true;
+        requestAnimationFrame(() => {
+            rafScheduled = false;
+            updateButton();
+        });
+    };
+
+    const start = () => {
+        updateButton();
+
+        const observer = new MutationObserver(() => {
+            if (document.querySelector(BUTTON_SELECTOR)) {
+                scheduleUpdate();
+            }
+        });
+        observer.observe(document.documentElement, {
+            childList: true,
+            subtree: true,
+            characterData: true
+        });
+        globalThis.__mdDownloadsIndicatorObserver = observer;
+
+        globalThis.__mdDownloadsIndicatorTimer = setInterval(updateButton, 2000);
+    };
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", start, { once: true });
+    } else {
+        start();
+    }
+})();
