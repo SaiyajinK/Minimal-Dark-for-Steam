@@ -49,10 +49,10 @@
 | 🎯 Overlay | 8 |
 | 📂 Sidebar | 16 |
 | 🔝 Topbar | 20 |
-| 🧩 Various | 11 |
+| 🧩 Various | 12 |
 | 🌍 Webkit | 15 |
 | 🎛️ Plugin | 2 |
-| **Total** | **144** |
+| **Total** | **145** |
 
 </p>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -1125,7 +1125,7 @@ _yes_ :<br>
 
 <hr>
 
-### <ins>Various options</ins> (11) : 
+### <ins>Various options</ins> (12) : 
 
 <details><summary>Alternative root menu icon :</summary><br>  
 
@@ -1182,6 +1182,17 @@ _Minimal Dark_ :<br>
 
 _Steam_ :<br>
 <img src="https://github.com/user-attachments/assets/5f4f3e1c-7eea-4e5f-b83b-8dc468ea9f0c"></p></details>
+
+<details><summary>Download state indicator :</summary><br>  
+
+_No indicator_ :<br>
+<img src="https://github.com/user-attachments/assets/03a7f68a-386e-4cca-844b-6c4cc6c456d1"></p>
+
+_With indicator (full border)_ :<br>
+<img src="https://github.com/user-attachments/assets/379bdd3e-f9c2-4772-a5d3-caf1b3b6b54d"></p>
+
+_With indicator (top border only)_ :<br>
+<img src="https://github.com/user-attachments/assets/cfdd08f3-075b-44cb-8cbd-4bf5a2d4cbc2"></p></details>
 
 <details><summary>Hide scrollbars :</summary><br>  
 
