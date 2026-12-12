@@ -765,110 +765,51 @@ div#SaleSection_4 .-Zy1ltcQDkE-.hBOvJNgGqZc-.y-uqPWCZDiM- ._74uHdEIOkro-.gTTlnAf
     border-radius: 0px !important;
 }
 
-/* auto-claim */ div#fgg-widget-root button {
-	/* border-radius: 0px 5px 5px 0px !important; */
-    border: 1px solid var(--minimal_dark_be_grey) !important;
-    background: var(--minimal_dark_blacker) !important;
+/* auto-claim */
+.autoclaim-toolbar-button:hover {
+    background: transparent !important;
+    border-color: transparent !important;
+}
+
+.autoclaim-toolbar-button svg {
     transition: .25s ease-out !important;
 }
 
-div#fgg-widget-root button:hover {
-    border: 1px solid var(--minimal_dark_color1) !important;
-    background: var(--minimal_dark_black) !important;
-    transition: .25s ease-out !important;
-    color: var(--minimal_dark_color1) !important;
-}
-
-div#fgg-widget-root button:hover svg polyline {
-    stroke: var(--minimal_dark_color1) !important;
+.autoclaim-toolbar-button:hover svg {
+    opacity: 1;
+    stroke: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-.fgg-tab-indicator {
-    background: var(--minimal_dark_color1) !important;
-    box-shadow: 0 0 8px rgba(var(--SystemAccentColorAccent-RGB), 0.25) !important;
+.autoclaim-toolbar-button {
+    width: 32px !important;
+    height: 32px !important;
+    color: grey !important;
+    transition: .25s ease-out !important;
 }
 
-div#fgg-widget-root button:hover svg path, div#fgg-widget-root button:hover svg rect {
-    stroke: var(--minimal_dark_color1) !important;
+.autoclaim-pill.is-active, .autoclaim-pill.is-active {
+    transition: .25s ease-out !important;
+	font-weight: 400 !important;
 }
 
-div#fgg-widget-root div {
-    /* backdrop-filter: blur(8px) !important; */
-    border-radius: 0px !important;
+.autoclaim-pill.is-active, .autoclaim-pill.is-active:hover {
+    color: var(--minimal_dark_color) !important;
+    font-weight: 400 !important;
+    transition: .25s ease-out !important;
 }
 
-button#fgg-tab-games.fgg-tab, button#fgg-tab-settings.fgg-tab {
-    border-radius: 0px !important;
-    font-size: 12px !important;
+.autoclaim-pill {
+    transition: .25s ease-out !important;
 }
 
-.fgg-header button#fgg-close {
-    border-radius: 0px !important;
+.autoclaim-pill:hover {
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
 }
+/* end auto-claim */
 
-div#fgg-body button#fgg-autoadd {
-    border-radius: 0px !important;
-}
-
-
-
-div#fgg-body button#fgg-notifygrab {
-    border-radius: 0px !important;
-}
-
-.fgg-toggle-knob {
-    border-radius: 0px !important;
-}
-
-.fgg-tab.active {
-    color: var(--minimal_dark_color1) !important;
-}
-
-div#fgg-body .fgg-empty .fgg-empty-icon svg.fgg-radar .fgg-radar-dot {
-    fill: var(--minimal_dark_color1) !important;
-}
-
-div#fgg-body .fgg-empty .fgg-empty-icon svg circle {
-    stroke: var(--minimal_dark_color1) !important;
-}
-
-div#fgg-body .fgg-empty .fgg-empty-icon svg.fgg-radar .fgg-radar-pulse {
-    stroke: var(--minimal_dark_color1) !important;
-}
-
-.fgg-empty-title, .fgg-hint-label {
-    font-size: 12px !important;
-}
-
-#fgg-body .fgg-hint-card .fgg-hint-label, #fgg-body .fgg-hint-card .fgg-hint-text {
-    backdrop-filter: none !important;
-}
-
-.fgg-card:hover {
-    border: 1px solid var(--minimal_dark_color1) !important;
-    transform: translate(0px) !important;
-    transition: none !important;
-}
-
-.fgg-card-accent {
-    background: var(--minimal_dark_color1) !important;
-}
-
-span#fgg-games-badge {
-    background: var(--minimal_dark_red2) !important;
-    border: 1px solid #ffffffbf !important;
-    color: white !important;
-}
-
-.fgg-card {
-    animation: none !important;
-}
-
-.fgg-toggle {
-    border-radius: 0px !important;
-}
-/* end auto-claim */ .PFP2RDjCi0w-, ._1isLDN8xbFyCDG5jtMO7J3, .tWdu3iqQbcE- {
+.PFP2RDjCi0w-, ._1isLDN8xbFyCDG5jtMO7J3, .tWdu3iqQbcE- {
     border-radius: 0px !important;
 }
 
