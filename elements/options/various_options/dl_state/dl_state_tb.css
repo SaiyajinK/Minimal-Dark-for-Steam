@@ -1,0 +1,59 @@
+.ip-YZhijAMZcuRoXBGiye {
+    position: relative !important;
+    overflow: visible !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"] {
+    border-top: 1px solid #e5d34f !important;
+    transition: .25s ease-out !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"]:hover {
+    border-top-color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"]:not(:hover):not(:active) ._1KrJ3sFAqPBN9mfpaNTU5F {
+    background-color: #e5d34f !important;
+    transition: .25s ease-out !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"]::after {
+    content: attr(data-md-downloads-count) !important;
+    position: absolute !important;
+    top: -2px !important;
+    right: -4px !important;
+    min-width: 13px !important;
+    height: 13px !important;
+    padding: 0 3px !important;
+    box-sizing: border-box !important;
+    border-radius: var(--minimal_dark_corner) !important;
+    background-color: #e5d34f !important;
+    color: var(--minimal_dark_blacker_alt) !important;
+    border: 1px solid var(--minimal_dark_be_grey) !important;
+    font-size: 9px !important;
+    font-weight: 700 !important;
+    line-height: 11px !important;
+    text-align: center !important;
+    pointer-events: none !important;
+    z-index: 5 !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"][data-md-downloads-paused="true"] {
+	transition: .25s ease-out !important;
+    border-top-color: #f0b429 !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"][data-md-downloads-paused="true"]:hover {
+    border-color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"][data-md-downloads-paused="true"]:not(:hover):not(:active) ._1KrJ3sFAqPBN9mfpaNTU5F, .ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"][data-md-downloads-paused="true"]::after {
+    background-color: #f0b429 !important;
+}
+
+.ip-YZhijAMZcuRoXBGiye[data-md-downloads-available="true"]:hover::after {
+    background-color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
