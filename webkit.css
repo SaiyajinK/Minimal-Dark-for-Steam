@@ -16701,4 +16701,9 @@ a.EYF1OQwj3TE- .oWSo9BvK7oY-, button.EYF1OQwj3TE- .oWSo9BvK7oY- {
 .I5xcEcLqHQE-.OahpVA-2mkI- .nL4oSzmS8Ds- {
     border-radius: var(--minimal_dark_corner) !important;
 }
+
+.rFKwchjD-WU- {
+    border-start-start-radius: var(--minimal_dark_corner) !important;
+    border-end-start-radius: var(--minimal_dark_corner) !important;
+}
 /* end webkit */
