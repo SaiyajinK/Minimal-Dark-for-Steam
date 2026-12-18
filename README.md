@@ -49,10 +49,10 @@
 | 🎯 Overlay | 8 |
 | 📂 Sidebar | 16 |
 | 🔝 Topbar | 20 |
-| 🧩 Various | 12 |
+| 🧩 Various | 13 |
 | 🌍 Webkit | 15 |
 | 🎛️ Plugin | 2 |
-| **Total** | **145** |
+| **Total** | **146** |
 
 </p>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -1125,7 +1125,7 @@ _yes_ :<br>
 
 <hr>
 
-### <ins>Various options</ins> (12) : 
+### <ins>Various options</ins> (13) : 
 
 <details><summary>Alternative root menu icon :</summary><br>  
 
@@ -1214,6 +1214,14 @@ _Static_ :<br>
 
 _yes_ :<br>
 <img src="https://github.com/user-attachments/assets/02d66245-6dbc-4353-97fd-8d78f4638d66"></p></details>
+
+<details><summary>Non-Steam game playtime :</summary><br>  
+
+_no_ :<br>
+<img src="https://github.com/user-attachments/assets/fa9e1dcc-fdcd-4cc8-8416-e5b219ab1a25"></p>
+
+_yes_ :<br>
+<img src="https://github.com/user-attachments/assets/9a0d925f-b513-498b-9463-509ee9e9bc63"></p></details>
 
 <details><summary>Pure black color (OLED) :</summary><br>  
 
