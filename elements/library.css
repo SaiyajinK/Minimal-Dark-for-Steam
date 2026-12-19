@@ -348,6 +348,10 @@
     transform: scale(1.04);
 }
 
+._8yMpZzQWXLQ-.LhH5J207YUM- .u3hyiCLBqlw-.LhH5J207YUM- img {
+    transform: scale(1.04);
+}
+
 ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(._3VOR2AeYATx3qSE0I-Pm-5):active, ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC._2YsY_x7hLyKlUqjX9bhn0R:not(._3VOR2AeYATx3qSE0I-Pm-5):active {
     filter: brightness(1.1) !important;
 }
@@ -1736,4 +1740,8 @@ svg._1dzQL1mVR8GTmmSi_kpDgr path {
 
 html body .PortraitImage.CustomImage > img._24_AuLm54JVe1Zc0AApCDR, html body .PortraitImage:not(.CustomImage) > img._24_AuLm54JVe1Zc0AApCDR {
     object-fit: fill !important;
+}
+
+._4jbG0oe2QO4- {
+    background-image: none !important;
 }
