@@ -16706,4 +16706,75 @@ a.EYF1OQwj3TE- .oWSo9BvK7oY-, button.EYF1OQwj3TE- .oWSo9BvK7oY- {
     border-start-start-radius: var(--minimal_dark_corner) !important;
     border-end-start-radius: var(--minimal_dark_corner) !important;
 }
+
+.SGAqJ5sWDFk- {
+    background: var(--minimal_dark_blacker_alt) !important;
+    border: 1px solid var(--minimal_dark_be_grey) !important;
+    border-radius: var(--minimal_dark_corner) !important;
+}
+
+.SGAqJ5sWDFk- .KG-MYUWr-bI- .XtS1zGf5ZRM- {
+    background-color: var(--minimal_dark_blacker_alt1) !important;
+    border-radius: var(--minimal_dark_corner) !important;
+    border: 1px solid var(--minimal_dark_be_grey) !important;
+}
+
+._4fKmv-vjN18- {
+    background: var(--minimal_dark_blacker_alt) !important;
+    border-radius: var(--minimal_dark_corner) !important;
+    border: 1px solid var(--minimal_dark_be_grey) !important;
+}
+
+.dAKtJif-TvE- {
+    color: var(--minimal_dark_color1) !important;
+    border-bottom: 1px solid var(--minimal_dark_be_grey) !important;
+}
+
+.v2ki0uInhRU-.v2ki0uInhRU- {
+    background: #12121254 !important;
+}
+
+._9pIgUCAj7Fg-.U2QbtJpr6A0- {
+    height: 50vh !important;
+}
+
+.T2oJCDd5tgo- .-mKNEpPKN5M- {
+    padding-top: 10vh !important;
+}
+
+.OgnzJL8dt9k- {
+    border-radius: var(--minimal_dark_corner) !important;
+    border: 1px solid var(--minimal_dark_invisiblegrey) !important;
+}
+
+.YR06jcjcqq0-:hover, .N-3dV6EGIb0-:hover {
+    border-radius: var(--minimal_dark_corner) !important;
+    border: 1px solid var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.N-3dV6EGIb0-:hover span.X7vR4UwyQ10- {
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.N-3dV6EGIb0- ._4wHdhfSncuQ- {
+    transition: .25s ease-out !important;
+}
+
+.N-3dV6EGIb0-:hover ._4wHdhfSncuQ- {
+    color: var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+.rnSSdvjnnIY-:hover {
+    border-radius: var(--minimal_dark_corner) !important;
+    background: var(--minimal_dark_black) !important;
+    border: 1px solid var(--minimal_dark_color) !important;
+    transition: .25s ease-out !important;
+}
+
+._3GiOMfMgSIk- {
+    height: 70px !important;
+}
 /* end webkit */
