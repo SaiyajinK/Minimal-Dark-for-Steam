@@ -1,0 +1,14 @@
+@import url("./show_sidebar_mouseover.css");
+
+._3xRRJfD2xy95i9NhJxLTp0 {
+    position: relative !important;
+}
+
+.uht8-6ZJUF0- {
+    position: absolute !important;
+    inset: 0 0 0 auto !important;
+    z-index: 50 !important;
+    border: 1px solid var(--minimal_dark_be_grey) !important;
+    border-top: none !important;
+    border-bottom: none !important;
+}
