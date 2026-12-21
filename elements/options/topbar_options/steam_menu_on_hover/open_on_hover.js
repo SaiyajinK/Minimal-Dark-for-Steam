@@ -152,8 +152,12 @@
     }
 
     /* Autres fenêtres de menu. */
-    if (popupRoot.classList.contains("ContextMenuPopup")) {
+    if (
+        popupRoot.classList.contains("ContextMenuPopup") ||
+        popupRoot.classList.contains("MillenniumWindow_ContextMenu")
+    ) {
         let closeTimer = null;
+        const ownerDocument = ownerWindow?.document;
 
         const cancelClose = () => {
             clearTimeout(closeTimer);
@@ -165,9 +169,36 @@
 
             closeTimer = setTimeout(() => {
                 closeTimer = null;
+
+                if (
+                    isNotificationsPopup &&
+                    ownerDocument?.querySelector(".NotificationsButton:hover")
+                ) {
+                    return;
+                }
+
                 window.SteamClient?.Window?.Close?.();
             }, 200);
         };
+
+        const handleOwnerPointerMove = event => {
+            if (event.target.closest?.(".AccountMenu")) {
+                cancelClose();
+            } else if (closeTimer === null) {
+                queueClose();
+            }
+        };
+
+        const stopOwnerTracking = () => {
+            ownerDocument?.removeEventListener("pointermove", handleOwnerPointerMove);
+            window.removeEventListener("pagehide", stopOwnerTracking);
+            cancelClose();
+        };
+
+        if (ownerDocument && popupRoot.classList.contains("Account_Menu")) {
+            ownerDocument.addEventListener("pointermove", handleOwnerPointerMove);
+            window.addEventListener("pagehide", stopOwnerTracking);
+        }
 
         const handleNotificationPointerMove = event => {
             if (
@@ -202,7 +233,7 @@
 
         globalThis[instanceKey] = {
             stop: () => {
-                cancelClose();
+                stopOwnerTracking();
 
                 document.removeEventListener(
                     "pointermove",
@@ -228,14 +259,12 @@
     /* Fenêtre principale de Steam. */
     let hoverTimer = null;
     let activeResetTimer = null;
+    let openedNotificationsControl = null;
 
-    /* Les menus classiques s’ouvrent immédiatement. */
     const hoverDelay = 0;
 
-    /* Le menu du compte attend la fin de son agrandissement. */
     const accountMenuDelay = 280;
 
-    /* Les notifications s’ouvrent après une demi-seconde. */
     const notificationsButtonDelay = 500;
 
     const selector =
@@ -285,6 +314,13 @@
         const control = getHoverControl(event.target);
 
         if (
+            openedNotificationsControl &&
+            control !== openedNotificationsControl
+        ) {
+            openedNotificationsControl = null;
+        }
+
+        if (
             !control ||
             movedInsideControl(control, event)
         ) {
@@ -301,6 +337,11 @@
                 control.matches(":hover") &&
                 globalThis[activeControlKey] !== control
             ) {
+                if (control.matches(".NotificationsButton")) {
+                    if (openedNotificationsControl === control) return;
+                    openedNotificationsControl = control;
+                }
+
                 globalThis[activeControlKey] = control;
                 control.click();
             }
@@ -321,10 +362,6 @@
         clearTimeout(activeResetTimer);
         hoverTimer = null;
 
-        /*
-         * Le menu Account conserve son état un peu plus longtemps
-         * afin que sa popup puisse récupérer son bouton d’origine.
-         */
         activeResetTimer = setTimeout(() => {
             activeResetTimer = null;
 
