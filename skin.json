@@ -1687,13 +1687,23 @@
 		
 		"Show sidebar on mouseover :": {
 		"tab": "Sidebar options (16)",
-		"description": "> Choose whether the sidebar remains visible or appears only on hover.\n\n- Default : Keep the sidebar visible.\n- On hover : Show the sidebar when hovered.\n\nNote : Advanced filters and filter buttons are unavailable in hover mode.",
+		"description": "> Choose how the sidebar appears in the library.\n\n- Default : Keep the sidebar visible.\n- On hover : Reveal the sidebar on hover and shift the library content.\n- On hover (overlay left) : Reveal the sidebar over the left side of the library without shifting the content.\n- On hover (overlay right) : Reveal the sidebar over the right side of the library without shifting the content.\n\nNote : Advanced filters and filter buttons are unavailable in all hover modes.",
 		"default": "Default",
 		"values": {
 			"Default": {},
 			"On hover": {
 			"TargetCss": {
 			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.css"
+					}
+				},
+			"On hover (overlay left)": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_l.css"
+					}
+				},
+			"On hover (overlay right)": {
+			"TargetCss": {
+			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_r.css"
 					}
 				}
 			}
@@ -2675,7 +2685,7 @@
 	"author": "SaiyajinK",
 	"description": "Highly customizable dark minimalist skin for Steam.",
 	"name": "Minimal Dark",
-	"version": "6.8.0",
+	"version": "6.8.4",
 
 	"github": {
 		"owner": "SaiyajinK",
