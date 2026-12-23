@@ -4,8 +4,8 @@
 
 :root { 
 
---minimal_dark_color1: var(--SystemAccentColorAccent) !important;
---minimal_dark_color_rgb1: var(--SystemAccentColorAccent-RGB);
+--minimal_dark_color1: var(--SystemAccentColor) !important;
+--minimal_dark_color_rgb1: var(--SystemAccentColor-RGB);
 
 /* global colors */
 --minimal_dark_be_grey: #262626;
