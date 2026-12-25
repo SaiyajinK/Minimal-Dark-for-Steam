@@ -1686,27 +1686,36 @@
 		},
 		
 		"Show sidebar on mouseover :": {
-		"tab": "Sidebar options (16)",
-		"description": "> Choose how the sidebar appears in the library.\n\n- Default : Keep the sidebar visible.\n- On hover : Reveal the sidebar on hover and shift the library content.\n- On hover (overlay left) : Reveal the sidebar over the left side of the library without shifting the content.\n- On hover (overlay right) : Reveal the sidebar over the right side of the library without shifting the content.\n\nNote : Advanced filters and filter buttons are unavailable in all hover modes.",
-		"default": "Default",
-		"values": {
-			"Default": {},
-			"On hover": {
-			"TargetCss": {
-			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.css"
-					}
-				},
-			"On hover (overlay left)": {
-			"TargetCss": {
-			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_l.css"
-					}
-				},
-			"On hover (overlay right)": {
-			"TargetCss": {
-			"affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_r.css"
-					}
-				}
-			}
+	    "tab": "Sidebar options (16)",
+	    "description": "> Choose how the sidebar appears in the library.\n\n- Default : Keep the sidebar visible.\n- On hover : Reveal the sidebar on hover and shift the library content.\n- On hover (overlay left) : Reveal the sidebar over the left side of the library without shifting the content.\n- On hover (overlay right) : Reveal the sidebar over the right side of the library without shifting the content.\n\nNote : Advanced filters and filter buttons are unavailable in all hover modes.",
+	    "default": "Default",
+	    "values": {
+	        "Default": {},
+	        "On hover": {
+	        "TargetCss": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.css"
+	            },
+	        "TargetJs": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.js"
+	            }
+	        },
+	        "On hover (overlay left)": {
+	        "TargetCss": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_l.css"
+	            },
+	        "TargetJs": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.js"
+	            }
+	        },
+	        "On hover (overlay right)": {
+	        "TargetCss": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover_overlay_r.css"
+	            },
+	        "TargetJs": {
+	        "affects": [".*"], "src": "elements/options/sidebar_options/mouseover/show_sidebar_mouseover.js"
+	            	}
+	        	}
+	    	}
 		},
 		
 		"Alignment fix for 4K resolution :": {
