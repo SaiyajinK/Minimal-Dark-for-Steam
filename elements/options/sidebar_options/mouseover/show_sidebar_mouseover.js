@@ -67,6 +67,4 @@
             delete globalThis[INSTANCE_KEY];
         }
     };
-
-    console.info("[Minimal Dark] Sidebar-Kontextmenü-Erkennung aktiv.");
 })();
