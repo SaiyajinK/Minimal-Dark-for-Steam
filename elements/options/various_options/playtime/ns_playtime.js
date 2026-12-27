@@ -32,9 +32,9 @@
 
             const unit = match[1];
             // Distinguish between hours and minutes based on common unit prefixes
-            if (/^(hrs|std|heures|ore|horas|godz|hod|uur|tim|tuntia|timer|ч)/i.test(unit)) {
+            if (/^(hrs|std|heures|ore|horas|godz|hod|uur|tim|tuntia|timer|ч|時間|小时|時|시간)/i.test(unit)) {
                 hoursUnit = unit;
-            } else if (/^(min|perc|dak|мин)/i.test(unit)) {
+            } else if (/^(min|perc|dak|мин|分|분)/i.test(unit)) {
                 minutesUnit = unit;
             }
 
