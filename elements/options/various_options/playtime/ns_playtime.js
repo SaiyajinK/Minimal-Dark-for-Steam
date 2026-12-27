@@ -105,7 +105,7 @@
             for (const [label, minutes] of fields) {
                 const text = label.textContent.replace(
                     /(:\s*).+$/u,
-                                                       (_, separator) => `${separator}${formatPlaytime(minutes)}`
+                    (_, separator) => `${separator}${formatPlaytime(minutes)}`
                 );
 
                 if (label.textContent !== text) label.textContent = text;
@@ -117,7 +117,7 @@
         const cutoff = now - fortnight;
         return entry.sessions.reduce(
             (sum, session) => session.time > cutoff ? sum + session.minutes : sum,
-                                     0
+            0
         );
     }
 
@@ -154,7 +154,7 @@
                     if (Number.isInteger(minutes) && minutes >= 0) finish(minutes);
                 });
 
-                    if (finished) subscription?.unregister?.();
+                if (finished) subscription?.unregister?.();
             } catch {
                 finish();
             }
