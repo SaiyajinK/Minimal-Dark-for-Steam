@@ -17,10 +17,56 @@
         console.warn("[Minimal Dark] Playtime history unavailable.", error);
     }
 
+    function getPlaytimeUnits() {
+        const locale = document.documentElement.lang || navigator.language || "en-US";
+        let hoursUnit = null;
+        let minutesUnit = null;
+
+        // Read localized units from regular Steam games currently rendered in the grid
+        for (const label of document.querySelectorAll(".vUYEotW5MJo-, .TWe-fCnvkV0-")) {
+            const block = label.closest(".tl3IX5nnQlU-") ?? label.parentElement;
+            if (history[getPlaytimeBlockAppId(block)]) continue;
+
+            const match = label.textContent.match(/:\s*[\d.,]+\s*([^\d\s]+)\s*$/u);
+            if (!match) continue;
+
+            const unit = match[1];
+            // Distinguish between hours and minutes based on common unit prefixes
+            if (/^(hrs|std|heures|ore|horas|godz|hod|uur|tim|tuntia|timer|ч)/i.test(unit)) {
+                hoursUnit = unit;
+            } else if (/^(min|perc|dak|мин)/i.test(unit)) {
+                minutesUnit = unit;
+            }
+
+            if (hoursUnit && minutesUnit) break;
+        }
+
+        // Fallback based on Steam client language if no regular Steam game is visible
+        const shortLang = locale.slice(0, 2).toLowerCase();
+        const fallbacks = {
+            de: { h: "Std.", m: "Min." },
+            fr: { h: "heures", m: "minute(s)" },
+            es: { h: "h", m: "min" },
+            it: { h: "ore", m: "min" },
+            pt: { h: "h", m: "min" },
+            pl: { h: "godz.", m: "min" },
+            ru: { h: "ч.", m: "мин." },
+            en: { h: "hrs", m: "mins" }
+        };
+        const fb = fallbacks[shortLang] || fallbacks.en;
+
+        return {
+            locale,
+            hours: hoursUnit || fb.h,
+            minutes: minutesUnit || fb.m
+        };
+    }
+
     function formatPlaytime(minutes) {
+        const units = getPlaytimeUnits();
         return minutes >= 120
-            ? `${(minutes / 60).toLocaleString("fr-FR", { maximumFractionDigits: 1 })} heures`
-            : `${minutes.toLocaleString("fr-FR")} minute(s)`;
+        ? `${(minutes / 60).toLocaleString(units.locale, { maximumFractionDigits: 1 })} ${units.hours}`
+        : `${minutes.toLocaleString(units.locale)} ${units.minutes}`;
     }
 
     function getPlaytimeBlockAppId(block) {
@@ -59,7 +105,7 @@
             for (const [label, minutes] of fields) {
                 const text = label.textContent.replace(
                     /(:\s*).+$/u,
-                    (_, separator) => `${separator}${formatPlaytime(minutes)}`
+                                                       (_, separator) => `${separator}${formatPlaytime(minutes)}`
                 );
 
                 if (label.textContent !== text) label.textContent = text;
@@ -71,7 +117,7 @@
         const cutoff = now - fortnight;
         return entry.sessions.reduce(
             (sum, session) => session.time > cutoff ? sum + session.minutes : sum,
-            0
+                                     0
         );
     }
 
@@ -108,7 +154,7 @@
                     if (Number.isInteger(minutes) && minutes >= 0) finish(minutes);
                 });
 
-                if (finished) subscription?.unregister?.();
+                    if (finished) subscription?.unregister?.();
             } catch {
                 finish();
             }
