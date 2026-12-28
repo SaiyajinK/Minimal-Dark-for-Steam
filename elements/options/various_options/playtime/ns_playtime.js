@@ -17,56 +17,58 @@
         console.warn("[Minimal Dark] Playtime history unavailable.", error);
     }
 
+    const playtimeUnits = {
+        "en": { h: "hrs", m: "min" },
+        "de": { h: "Std.", m: "Min." },
+        "fr": { h: "heures", m: "minute(s)" },
+        "es": { h: "h", m: "min" },
+        "es-419": { h: "h", m: "min" },
+        "it": { h: "ore", m: "min" },
+        "pt": { h: "h", m: "min" },
+        "pt-br": { h: "h", m: "min" },
+        "pl": { h: "godz.", m: "min" },
+        "ru": { h: "ч.", m: "мин." },
+        "zh-cn": { h: "小时", m: "分钟" },
+        "zh-tw": { h: "小時", m: "分鐘" },
+        "ja": { h: "時間", m: "分", space: "" },
+        "ko": { h: "시간", m: "분", space: "" },
+        "bg": { h: "ч.", m: "мин." },
+        "cs": { h: "h", m: "min" },
+        "da": { h: "timer", m: "min." },
+        "nl": { h: "uur", m: "min." },
+        "fi": { h: "tuntia", m: "min" },
+        "el": { h: "ώρες", m: "λεπτά" },
+        "hu": { h: "óra", m: "perc" },
+        "no": { h: "timer", m: "min" },
+        "ro": { h: "ore", m: "minute" },
+        "sv": { h: "timmar", m: "minuter" },
+        "tr": { h: "saat", m: "dakika" },
+        "uk": { h: "год", m: "хв" },
+        "id": { h: "jam", m: "menit" },
+        "ms": { h: "jam", m: "min" },
+        "th": { h: "ชั่วโมง", m: "นาที" },
+        "vi": { h: "tiếng", m: "phút" }
+    };
+
     function getPlaytimeUnits() {
         const locale = document.documentElement.lang || navigator.language || "en-US";
-        let hoursUnit = null;
-        let minutesUnit = null;
-
-        // Read localized units from regular Steam games currently rendered in the grid
-        for (const label of document.querySelectorAll(".vUYEotW5MJo-, .TWe-fCnvkV0-")) {
-            const block = label.closest(".tl3IX5nnQlU-") ?? label.parentElement;
-            if (history[getPlaytimeBlockAppId(block)]) continue;
-
-            const match = label.textContent.match(/:\s*[\d.,]+\s*([^\d\s]+)\s*$/u);
-            if (!match) continue;
-
-            const unit = match[1];
-            // Distinguish between hours and minutes based on common unit prefixes
-            if (/^(hrs|std|heures|ore|horas|godz|hod|uur|tim|tuntia|timer|ч|時間|小时|時|시간)/i.test(unit)) {
-                hoursUnit = unit;
-            } else if (/^(min|perc|dak|мин|分|분)/i.test(unit)) {
-                minutesUnit = unit;
-            }
-
-            if (hoursUnit && minutesUnit) break;
-        }
-
-        // Fallback based on Steam client language if no regular Steam game is visible
-        const shortLang = locale.slice(0, 2).toLowerCase();
-        const fallbacks = {
-            de: { h: "Std.", m: "Min." },
-            fr: { h: "heures", m: "minute(s)" },
-            es: { h: "h", m: "min" },
-            it: { h: "ore", m: "min" },
-            pt: { h: "h", m: "min" },
-            pl: { h: "godz.", m: "min" },
-            ru: { h: "ч.", m: "мин." },
-            en: { h: "hrs", m: "mins" }
-        };
-        const fb = fallbacks[shortLang] || fallbacks.en;
+        const normalizedLocale = locale.toLowerCase();
+        const shortLang = normalizedLocale.split("-")[0];
+        const units = playtimeUnits[normalizedLocale] || playtimeUnits[shortLang] || playtimeUnits.en;
 
         return {
             locale,
-            hours: hoursUnit || fb.h,
-            minutes: minutesUnit || fb.m
+            hours: units.h,
+            minutes: units.m,
+            space: units.space ?? " "
         };
     }
 
     function formatPlaytime(minutes) {
         const units = getPlaytimeUnits();
         return minutes >= 120
-        ? `${(minutes / 60).toLocaleString(units.locale, { maximumFractionDigits: 1 })} ${units.hours}`
-        : `${minutes.toLocaleString(units.locale)} ${units.minutes}`;
+        ? `${(minutes / 60).toLocaleString(units.locale, { maximumFractionDigits: 1 })}${units.space}${units.hours}`
+        : `${minutes.toLocaleString(units.locale)}${units.space}${units.minutes}`;
     }
 
     function getPlaytimeBlockAppId(block) {
@@ -87,6 +89,14 @@
     }
 
     function updatePlaytimeLabels() {
+        const units = getPlaytimeUnits();
+        const escapeRegex = str => str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const unitPattern = `${escapeRegex(units.hours)}|${escapeRegex(units.minutes)}`;
+        const leadingValueRegex = new RegExp(
+            `^(\\s*)\\d+(?:[.,\\s]\\d+)*\\s*(?:${unitPattern})`,
+            "u"
+        );
+
         for (const totalLabel of document.querySelectorAll(".vUYEotW5MJo-")) {
             const labels = totalLabel.parentElement;
             const recentLabel = labels?.querySelector(".TWe-fCnvkV0-");
@@ -103,10 +113,10 @@
             ];
 
             for (const [label, minutes] of fields) {
-                const text = label.textContent.replace(
-                    /(:\s*).+$/u,
-                    (_, separator) => `${separator}${formatPlaytime(minutes)}`
-                );
+                const value = formatPlaytime(minutes);
+                const text = /[:：]/.test(label.textContent)
+                    ? label.textContent.replace(/([:：]\s*).+$/u, (_, separator) => `${separator}${value}`)
+                    : label.textContent.replace(leadingValueRegex, (_, lead) => `${lead}${value}`);
 
                 if (label.textContent !== text) label.textContent = text;
             }
