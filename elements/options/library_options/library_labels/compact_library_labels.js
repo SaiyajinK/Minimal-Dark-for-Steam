@@ -14,7 +14,7 @@
     }
 
     function update() {
-		const covers = document.querySelectorAll(".WYgDg9NyCcMIVuMyZ_NBC.Portrait");
+		const covers = document.querySelectorAll("._8yMpZzQWXLQ-:is(.Portrait,.KxRLo1Q-z9o-,.rAPr2sikM5g-,.l7lg4qCRHE8-,._5hi3ZOoSHCI-)");
 
 		const cover = Array.from(covers).reduce((largest, current) => {
 			return !largest || current.offsetWidth > largest.offsetWidth
@@ -27,12 +27,12 @@
         const y = compactY(width);
 
         style.textContent = `
-            ._1LJqx_qFOC8199RBQO5kU8 {
+            .etfNssUOoWY- {
                 transform: translate(1px, ${y}px) !important;
                 display: inline-block !important;
             }
 
-            ._1LJqx_qFOC8199RBQO5kU8._31wTtQjCH2ZSKgMiMZLhAM {
+            .etfNssUOoWY-._31wTtQjCH2ZSKgMiMZLhAM {
                 transform: translate(1px, ${y}px) !important;
             }
         `;

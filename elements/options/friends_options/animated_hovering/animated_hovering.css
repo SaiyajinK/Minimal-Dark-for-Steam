@@ -3,17 +3,17 @@
     transition: .25s ease-out !important;
 }
 
-.friend.ingame.friendStatusHover.Panel.Focusable:hover .labelHolder {
+.friend:is(.ingame,.KyChXFxK0cQ-).friendStatusHover.Panel.Focusable:hover .labelHolder {
     transform: scale(1) translate(5px, 0px) !important;
     transition: .25s ease-out !important;
 }
 
-.friend.ingame.awayOrSnooze.friendStatusHover.Panel.Focusable:hover .labelHolder {
+.friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze.friendStatusHover.Panel.Focusable:hover .labelHolder {
     transform: scale(1) translate(5px, -3px) !important;
     transition: .25s ease-out !important;
 }
 
-.CompactFriendsList .friend.ingame.awayOrSnooze.friendStatusHover.Panel.Focusable:hover .labelHolder {
+.CompactFriendsList .friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze.friendStatusHover.Panel.Focusable:hover .labelHolder {
     transform: scale(1) translate(5px, -3px) !important;
     transition: .25s ease-out !important;
 }

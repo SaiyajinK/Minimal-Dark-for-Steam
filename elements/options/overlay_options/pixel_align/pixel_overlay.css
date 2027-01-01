@@ -1,10 +1,10 @@
 /* Overlay windows */
-#popup_target .OverlayPopup {
+#popup_target .OverlayPopup,#popup_target .i3MwXyLhj00-,#popup_target .a924d-UhvAk- {
     border-radius: var(--minimal_dark_corner) !important;
     overflow: hidden !important;
 }
 
-#popup_target .OverlayPopup::after {
+#popup_target .OverlayPopup::after,#popup_target .i3MwXyLhj00-::after,#popup_target .a924d-UhvAk-::after {
     content: "";
     position: fixed;
     inset: 0;
@@ -40,55 +40,55 @@ html.minimal-dark-overlay-friends
 }
 
 /* Overlay title-bar buttons */
-.PinWindowButton,
-.CloudSyncButton,
-.FlipWindowButton {
+.PinWindowButton,.XD5AgxZ7cQs-,.NqV-KkxW8Ao-,
+.CloudSyncButton,.Y3TwRs3087s-,._5fm2twsnJMk-,
+.FlipWindowButton,.Hxb0mqhWes8-,.aSROiKdGURI- {
     border-radius: var(--minimal_dark_corner) !important;
     overflow: hidden !important;
 }
 
 /* Notes */
-.GameNotes .PagedSettingsDialog_PageListColumn {
+.GameNotes .PagedSettingsDialog_PageListColumn,.GameNotes .OrbQbwXDhqM-,.GameNotes .bJnp2JbJE5I- {
     min-width: 180px !important;
     border: none !important;
 }
 
-.GameNotes .PagedSettingDialog_ContentColumn {
+.GameNotes .PagedSettingDialog_ContentColumn,.GameNotes .DzZHob0k3yg- {
     border: none !important;
     border-left: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: 0 !important;
 }
 
-.GameNotes .PagedSettingsDialog_PageListItem {
+.GameNotes .PagedSettingsDialog_PageListItem,.GameNotes .rB0bL-tvRQQ-,.GameNotes ._2z011FprYp4- {
     margin-inline: 6px !important;
 }
 
-.GameNotes .EditorInput {
+.GameNotes .EditorInput,.GameNotes .kkukKS4eyUo- {
     border-radius: var(--minimal_dark_corner) !important;
     box-shadow: none !important;
     overflow: auto !important;
 }
 
 /* Clock */
-.OverlayTimer .OverlayClock {
+.OverlayTimer .OverlayClock,.OverlayTimer .Kpr1I0UjeI8- {
     height: 164px !important;
     padding: 6px 0 0 !important;
 }
 
-.OverlayTimer.Flipped .OverlayClock {
+.OverlayTimer:is(.Flipped,._8v1objr56z4-,._10GhLTVIsDU-,.cw8phjbPO54-) .OverlayClock,.OverlayTimer:is(.Flipped,._8v1objr56z4-,._10GhLTVIsDU-,.cw8phjbPO54-) .Kpr1I0UjeI8- {
     padding: 0 0 6px !important;
 }
 
-.OverlayTimer.Flipped .ResizeTextContainer,
-.OverlayTimer.Flipped .title-bar-actions {
+.OverlayTimer:is(.Flipped,._8v1objr56z4-,._10GhLTVIsDU-,.cw8phjbPO54-) .ResizeTextContainer,.OverlayTimer:is(.Flipped,._8v1objr56z4-,._10GhLTVIsDU-,.cw8phjbPO54-) .eYn0gzid3j0-,
+.OverlayTimer:is(.Flipped,._8v1objr56z4-,._10GhLTVIsDU-,.cw8phjbPO54-) .title-bar-actions {
     transform: translateY(-6px) !important;
 }
 
-.OverlayTimer .ClockResizeSlider {
+.OverlayTimer .ClockResizeSlider,.OverlayTimer .OgIwvf6qpX0- {
     margin-right: 6px !important;
 }
 
-.OverlayTimer .ClockResizeSlider .DialogSlider_Grabber {
+.OverlayTimer :is(.ClockResizeSlider,.OgIwvf6qpX0-) .DialogSlider_Grabber {
     background-color: var(--minimal_dark_color) !important;
 }
 
@@ -97,14 +97,14 @@ html.minimal-dark-overlay-friends
     clip-path: inset(0 round var(--minimal_dark_corner)) !important;
 }
 
-.ScreenshotManager .StickyHeader {
+.ScreenshotManager .StickyHeader,.ScreenshotManager .rsRuk1J11Tk-,.ScreenshotManager .Lh7dHPO6x9M- {
     background: var(--minimal_dark_blacker_alt) !important;
     border: none !important;
     border-image: none !important;
     box-shadow: none !important;
 }
 
-.ScreenshotManager .DesktopBottomGlass {
+.ScreenshotManager .DesktopBottomGlass,.ScreenshotManager .hNxfOE3-JHw- {
     border: none !important;
     border-top: 1px solid var(--minimal_dark_be_grey) !important;
 }

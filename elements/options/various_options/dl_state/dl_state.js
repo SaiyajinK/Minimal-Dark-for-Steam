@@ -16,9 +16,9 @@
     const cleanups = [];
     globalThis.__mdDownloadsIndicatorCleanups = cleanups;
 
-    const BUTTON_SELECTOR = ".ip-YZhijAMZcuRoXBGiye";
-    const ACTIVE_SELECTOR = "._2VtAqT03BpBsVdmxwptn9D";
-    const QUEUE_TEXT_SELECTOR = "._3wJnTtcTLEp0R7eQj_mK8Y";
+    const BUTTON_SELECTOR = ".kQa4r1iuV-g-";
+    const ACTIVE_SELECTOR = ".KzxmdBLQwa0-";
+    const QUEUE_TEXT_SELECTOR = ".qg0CaUcZgx0-";
     const LOCAL_CLIENT_ID = "0";
 
     let cachedOverview = null;

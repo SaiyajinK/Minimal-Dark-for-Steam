@@ -21,11 +21,11 @@
 
     const start = () => {
         const html = document.documentElement;
-        const topBar = document.querySelector(".TopBar");
+        const topBar = document.querySelector(":is(.TopBar,.d6lC1DgobB8-,.t5AnaNViXok-,.uVbQMvjJKCo-)");
 
         if (!topBar) {
             const waitingObserver = new MutationObserver(() => {
-                if (!document.querySelector(".TopBar")) {
+                if (!document.querySelector(":is(.TopBar,.d6lC1DgobB8-,.t5AnaNViXok-,.uVbQMvjJKCo-)")) {
                     return;
                 }
 
@@ -47,10 +47,10 @@
 
         const modeClass = "MinimalDarkRootMenuMode";
         const expandedClass = "MinimalDarkTopbarExpanded";
-        const rootMenuBarSelector = ".RootMenuBar";
+        const rootMenuBarSelector = ":is(.RootMenuBar,.wea-05Lcymo-,.VDQJuFEEWG0-)";
         const rootButtonSelector =
-            ".RootMenuBar > .RootMenuButton:first-child";
-        const superNavSelector = ".SuperNav";
+            ":is(.RootMenuBar,.wea-05Lcymo-,.VDQJuFEEWG0-) > :is(.RootMenuButton,.ytSNyYnMij4-):first-child";
+        const superNavSelector = ":is(.SuperNav,.TeJUR2Ktcfk-)";
 
         let expanded = false;
         let allowNativeRootClick = false;

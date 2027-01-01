@@ -7,7 +7,7 @@
     const VERSION = 1;
 
     const MEASURE_SELECTOR = ".CSSGrid_Measure";
-    const GRID_SELECTOR = "._3vHkmRShhzwd67_MtEq8-n";
+    const GRID_SELECTOR = ".mZ-HBoqhfHg-";
     const ENABLE_PROPERTY =
         "--minimal-dark-compact-grid-enabled";
 

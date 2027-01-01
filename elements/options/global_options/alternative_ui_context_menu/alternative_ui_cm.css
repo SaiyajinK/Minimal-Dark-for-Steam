@@ -1,76 +1,76 @@
-.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Stream, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Connect, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Launch, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PlayMusic, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Play {
+.DesktopUI .OTYVuJUC6q4-.Stream, .DesktopUI .OTYVuJUC6q4-.Connect, .DesktopUI .OTYVuJUC6q4-.Launch, .DesktopUI .OTYVuJUC6q4-.PlayMusic, .DesktopUI .OTYVuJUC6q4-:is(.Play,.U3VfpnP1blU-,.fZsVaGob2qI-) {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover, .DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI:hover, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK {
+.DesktopUI ._76JQCA2LSJ0-:hover, .DesktopUI ._76JQCA2LSJ0-._1Zkw8Hwe0PE-, .avkhmtPZHyI- ._76JQCA2LSJ0-:hover, .avkhmtPZHyI- ._76JQCA2LSJ0-._1Zkw8Hwe0PE- {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover, .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-), .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-) {
     background: var(--minimal_dark_blacker) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n {
+.n2n5yuvfD-s- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
     background: var(--minimal_dark_blacker) !important;
 }
 
-html._14wqdluDeDnnEcg3OSLEmd ._2EstNjFIIZm_WUSKm5Wt7n {
+html._75X6HzwBhoc- .n2n5yuvfD-s- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-.WUOrULWKkGLl3ZUQdDXg8.WUOrULWKkGLl3ZUQdDXg8+._1n7Wloe5jZ6fSuvV18NNWI {
+._1PjdoSdI-Ds-._1PjdoSdI-Ds-+._76JQCA2LSJ0- {
     border-top: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-._2jXHP0742MyApMUVUM8IFn._21GPYlKBCLsHQpTsHw_RL_ {
+.odv3qL0jKrQ-.W3k-lO8dAVk- {
     border-bottom: 0.5px solid var(--minimal_dark_be_grey) !important;
 }
 
-.friendsui-container .contextMenuItem, .friendsui-container .contextMenuItem:hover, .friendsui-container .contextMenuItem._1KPWUt7wYWSfD3V7sYpsyT {
+.friendsui-container .contextMenuItem,.friendsui-container .O19fZ13-A5w-,.friendsui-container ._76JQCA2LSJ0-, .friendsui-container .contextMenuItem:hover,.friendsui-container .O19fZ13-A5w-:hover,.friendsui-container ._76JQCA2LSJ0-:hover, .friendsui-container :is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-)._1KPWUt7wYWSfD3V7sYpsyT {
     background: var(--minimal_dark_blacker) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-) {
     background: var(--minimal_dark_blacker) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-) {
     background: var(--minimal_dark_blacker) !important;
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled:hover {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-):hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-.DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz .lYnGtW6EEZqmYUVJH2wLC:hover {
+.DesktopUI .mT9IdiktM58-.mT9IdiktM58- .-Q70IKhkxYU-:hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-._1ZpBQtDqcKBbfIIv01Vs1R ._1ZtpSq62fy_8W-_0pMn5cu:hover.DesktopUI, .DesktopUI ._1ZpBQtDqcKBbfIIv01Vs1R ._1ZtpSq62fy_8W-_0pMn5cu:hover {
+.Y-UitQZyw1I- .v-diYmvQeTY-:hover.DesktopUI, .DesktopUI .Y-UitQZyw1I- .v-diYmvQeTY-:hover {
     background: var(--minimal_dark_be_grey) !important;
 }
 
-.DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz ._DialogInputContainer {
+.DesktopUI .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer {
     background: var(--minimal_dark_blacker) !important;
 }

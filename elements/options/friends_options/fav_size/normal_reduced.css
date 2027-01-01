@@ -18,7 +18,7 @@
     border: 1px solid rgb(128 128 128 / 90%) !important;
 }
 
-.quickAccessFriends .friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive {
+.quickAccessFriends .friendStatusHover:is(.ingame,.KyChXFxK0cQ-):hover, .friendStatusHover:is(.ingame,.KyChXFxK0cQ-).Friend_ContextMenuActive {
     border: 1px solid rgb(227 255 194 / 70%) !important;
 }
 
@@ -26,6 +26,6 @@
     border: 1px solid rgb(255 192 76 / 70%) !important;
 }
 
-.friendlist.compactView .friend.quickAccessFriend.friendStatusHover img._3h-QRJGxnVOIExtHD1R0f2.avatar.avatar {
+.friendlist:is(.compactView,.ne8a3CldZh4-) .friend.quickAccessFriend.friendStatusHover img.SZjygYPGg9E-:is(.avatar,.SZjygYPGg9E-):is(.avatar,.SZjygYPGg9E-) {
     transform: translate(1px, 0px) !important;
 }

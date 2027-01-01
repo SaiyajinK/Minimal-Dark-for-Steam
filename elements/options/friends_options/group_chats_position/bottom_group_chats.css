@@ -2,6 +2,6 @@
     transform: rotate(-90deg) !important;
 }
 
-.FriendsListChatSection.ChatRoomListContainerParent.Collapsed .ToggleGroupChatList .SVGIcon_DoubleArrow {
+.FriendsListChatSection.ChatRoomListContainerParent:is(.Collapsed,.eC8vHdft-BQ-,.B2AQ1VG-f9Y-,.GV51N5K9VR8-,.Rqg2fPDJ-Ro-,.VUBGRsk3LJY-,._1dYGeZbWvl8-,.emVI33ggFlI-) .ToggleGroupChatList .SVGIcon_DoubleArrow {
     transform: rotate(90deg) !important;
 }

@@ -27,18 +27,18 @@
     function find(target) {
         if (!(target instanceof Element)) return null;
 
-        const card = target.closest('.LibraryItemBox');
+        const card = target.closest(':is(.LibraryItemBox,._8yMpZzQWXLQ-)');
 
         if (!card || (
-			!card.closest('.BoxCarouselContents') &&
+			!card.closest(':is(.BoxCarouselContents,._2GDwall-nk8-,.ADMZI9w8lmM-)') &&
 			!card.classList.contains('InCollection')
 		)) return null;
 
-        const shelf = card.closest('.ShowcaseOuter');
+        const shelf = card.closest(':is(.ShowcaseOuter,.J0tG1UwH-N8-)');
         if (!shelf) return null;
 
         const image = card.querySelector(
-            '.PortraitImage img, .LandscapeImage img, .Container img[role="presentation"]'
+            ':is(.PortraitImage,.u3hyiCLBqlw-,._0I3QFsDDOjQ-) img, :is(.LandscapeImage,.x2N19gZL-3A-) img, :is(.Container,.aG9aVj7-h24-,.W44hcEOFMf4-,.hNQj9mD6qL8-,.yynG27oQm4U-,.lg6-cwV02aQ-,.pZTrbFaHidY-,.c-tonLiW0CM-,.NrI4nr027nw-,.tvTQjzHvd7Y-,.LmpzkV3uH7w-,.bOE8Shi4bNA-,.oEHpdaeCP6E-,.Ty5E1AvwRag-,.FaUYZVAae0c-,.HqhSk-epkI4-,.NbIMWHffcxM-,.Eduj5UGA4kg-,.z-n4RJbDF3w-,.Rt1W3uXgXFk-,.e7kJUePEtDg-,.-RwMs73Mz64-,.PKgMAKL-54s-,._1Xf7shL-iHY-,.X4ISJwd04aY-,.pRDDpIuNan0-,.Wqoi6fM3LcI-,.yayQUvZlsGE-,.HYKd6K0MQpQ-,.Aq5NYlWgszU-,.MSDmMwRUhl8-,.eEyAzyXoyfA-,.vmUN9Pgmwks-,.BkBFCZew-3g-,.Z1kXyS-rzHY-,.TMbLxXO0hoY-,.jMO7czlJARs-,.jsz9DAW75D8-,.pkvzFzigwfA-,.r6PgT1Tcex8-,.z-7owsLBLxU-) img[role="presentation"]'
         );
 
         const url = image?.currentSrc || image?.getAttribute('src');

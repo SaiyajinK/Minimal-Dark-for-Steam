@@ -8,8 +8,8 @@
     const instanceKey = "__minimalDarkSteamTabMenuClick";
     globalThis[instanceKey]?.stop?.();
 
-    const menuSelector = ".SuperNav > .SuperNavMenu";
-    const buttonSelector = ".MenuButton";
+    const menuSelector = ":is(.SuperNav,.TeJUR2Ktcfk-) > :is(.SuperNavMenu,._9i6wly5eFP8-)";
+    const buttonSelector = ":is(.MenuButton,.bmNe8VVYDpk-,.z2BHBESSYMM-,._9bDYflwE-1c-,._7Ncqx72nJZs-)";
     const reactPropsPrefix = "__reactProps$";
 
     const menuStates = new WeakMap();
@@ -167,7 +167,7 @@
         }
     };
 
-    const superNav = document.querySelector(".SuperNav");
+    const superNav = document.querySelector(":is(.SuperNav,.TeJUR2Ktcfk-)");
 
     patchAllMenus();
 

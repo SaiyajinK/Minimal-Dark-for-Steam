@@ -26,7 +26,7 @@
 
     const isPointInsideNotification = (x, y) => {
         const parts = document.querySelectorAll(
-            ".NotificationHeader, .NotificationsMenuScrollable"
+            ":is(.NotificationHeader,.JX7h-dItcEs-), :is(.NotificationsMenuScrollable,.pAjxqLDkSFs-)"
         );
 
         if (!parts.length) return true;
@@ -39,7 +39,7 @@
     };
 
     const isDirectHoverPopup = ownerControl?.matches?.(
-        ".RootMenuButton, .NotificationsButton, .AccountMenu"
+        ":is(.RootMenuButton,.ytSNyYnMij4-), :is(.NotificationsButton,.NrXJnE7n0oc-), :is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)"
     ) === true;
 
     if (topbarPopup) {
@@ -311,8 +311,8 @@
     const openedTopbarMenus = new Map();
 
     const getTopbarMenu = control => {
-        if (control.matches(".NotificationsButton")) return "notifications";
-        if (control.matches(".AccountMenu")) return "profile";
+        if (control.matches(":is(.NotificationsButton,.NrXJnE7n0oc-)")) return "notifications";
+        if (control.matches(":is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)")) return "profile";
         return null;
     };
 
@@ -361,8 +361,8 @@
     const notificationsButtonDelay = 500;
 
     const selector =
-        ".RootMenuBar > .RootMenuButton, " +
-        ".NotificationsButton, .AccountMenu";
+        ":is(.RootMenuBar,.wea-05Lcymo-,.VDQJuFEEWG0-) > :is(.RootMenuButton,.ytSNyYnMij4-), " +
+        ":is(.NotificationsButton,.NrXJnE7n0oc-), :is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)";
 
     const getHoverControl = target => {
         const control = target.closest?.(selector);
@@ -370,7 +370,7 @@
 
         if (
             control.matches(
-                ".NotificationsButton, .AccountMenu"
+                ":is(.NotificationsButton,.NrXJnE7n0oc-), :is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)"
             )
         ) {
             return control;
@@ -379,7 +379,7 @@
         const buttons = [
             ...control.parentElement.children
         ].filter(element =>
-            element.matches(".RootMenuButton")
+            element.matches(":is(.RootMenuButton,.ytSNyYnMij4-)")
         );
 
         return buttons.indexOf(control) < 5
@@ -388,11 +388,11 @@
     };
 
     const getOpeningDelay = control => {
-        if (control.matches(".NotificationsButton")) {
+        if (control.matches(":is(.NotificationsButton,.NrXJnE7n0oc-)")) {
             return notificationsButtonDelay;
         }
 
-        if (control.matches(".AccountMenu")) {
+        if (control.matches(":is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)")) {
             return accountMenuDelay;
         }
 
@@ -474,7 +474,7 @@
             ) {
                 globalThis[activeControlKey] = null;
             }
-        }, control.matches(".AccountMenu") ? 600 : 350);
+        }, control.matches(":is(.AccountMenu,.VqBHOVNze5M-,.oKtxLvvf5PA-)") ? 600 : 350);
     };
 
     const blockMousePress = event => {

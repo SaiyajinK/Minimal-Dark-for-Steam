@@ -2,7 +2,7 @@ html.friendsui-container.client_chat_frame.fullheight.SavedDimensionsPopup.core 
     padding-right: 6px !important;
 }
 
-.DropTarget.friendsListContainer.fullheight.Panel.Focusable .FriendsListChatSection.ChatRoomListContainerParent.Collapsed button.createChatRoomButton {
+:is(.DropTarget,.ysVX-iygbos-,._6SUri2YQhrU-,.P5PsyfpLvYg-,._1Ve-Oi9TvTI-,.Swi9-BHM8rQ-,.xm96-oe7oQc-).friendsListContainer.fullheight.Panel.Focusable .FriendsListChatSection.ChatRoomListContainerParent:is(.Collapsed,.eC8vHdft-BQ-,.B2AQ1VG-f9Y-,.GV51N5K9VR8-,.Rqg2fPDJ-Ro-,.VUBGRsk3LJY-,._1dYGeZbWvl8-,.emVI33ggFlI-) button.createChatRoomButton {
     padding-right: 24px !important;
 	transition: .25s ease-out !important;
 }

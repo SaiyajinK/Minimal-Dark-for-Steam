@@ -1,85 +1,85 @@
-.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI {
+.DesktopUI ._76JQCA2LSJ0-, .avkhmtPZHyI- ._76JQCA2LSJ0- {
     padding: 4px 10px !important;
 }
 
-.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI:hover, .DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI:hover, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK {
+.DesktopUI ._76JQCA2LSJ0-:hover, .DesktopUI ._76JQCA2LSJ0-._1Zkw8Hwe0PE-, .avkhmtPZHyI- ._76JQCA2LSJ0-:hover, .avkhmtPZHyI- ._76JQCA2LSJ0-._1Zkw8Hwe0PE- {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-.DesktopUI ._1n7Wloe5jZ6fSuvV18NNWI, ._3qIuY9S_vXm3IQS-uE9SRS ._1n7Wloe5jZ6fSuvV18NNWI {
+.DesktopUI ._76JQCA2LSJ0-, .avkhmtPZHyI- ._76JQCA2LSJ0- {
     border-left: 1px solid var(--minimal_dark_black) !important;
 	transition: .25s ease-out !important;
 }
 
-.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Stream:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Stream:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Connect:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Connect:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Launch:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Launch:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PlayMusic:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PlayMusic:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Play:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Play:focus {
+.DesktopUI .OTYVuJUC6q4-.Stream:hover, .DesktopUI .OTYVuJUC6q4-.Stream:focus, .DesktopUI .OTYVuJUC6q4-.Connect:hover, .DesktopUI .OTYVuJUC6q4-.Connect:focus, .DesktopUI .OTYVuJUC6q4-.Launch:hover, .DesktopUI .OTYVuJUC6q4-.Launch:focus, .DesktopUI .OTYVuJUC6q4-.PlayMusic:hover, .DesktopUI .OTYVuJUC6q4-.PlayMusic:focus, .DesktopUI .OTYVuJUC6q4-:is(.Play,.U3VfpnP1blU-,.fZsVaGob2qI-):hover, .DesktopUI .OTYVuJUC6q4-:is(.Play,.U3VfpnP1blU-,.fZsVaGob2qI-):focus {
     border-left: 1px solid transparent !important;
 	transition: .25s ease-out !important;
 }
 
-.DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Download:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Download:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Update:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Update:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PreLoad:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PreLoad:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Resume:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Resume:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Pause:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Pause:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.BorrowApp:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.BorrowApp:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Install:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.Install:focus, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PurchaseApp:hover, .DesktopUI .Z5iAXBkRFGnwpXsO8ANTl.PurchaseApp:focus {
+.DesktopUI .OTYVuJUC6q4-:is(.Download,.c80e-8p2BaI-):hover, .DesktopUI .OTYVuJUC6q4-:is(.Download,.c80e-8p2BaI-):focus, .DesktopUI .OTYVuJUC6q4-:is(.Update,._1r6vBpWTYCE-):hover, .DesktopUI .OTYVuJUC6q4-:is(.Update,._1r6vBpWTYCE-):focus, .DesktopUI .OTYVuJUC6q4-.PreLoad:hover, .DesktopUI .OTYVuJUC6q4-.PreLoad:focus, .DesktopUI .OTYVuJUC6q4-.Resume:hover, .DesktopUI .OTYVuJUC6q4-.Resume:focus, .DesktopUI .OTYVuJUC6q4-.Pause:hover, .DesktopUI .OTYVuJUC6q4-.Pause:focus, .DesktopUI .OTYVuJUC6q4-.BorrowApp:hover, .DesktopUI .OTYVuJUC6q4-.BorrowApp:focus, .DesktopUI .OTYVuJUC6q4-:is(.Install,.UVHfAOkj-Y4-):hover, .DesktopUI .OTYVuJUC6q4-:is(.Install,.UVHfAOkj-Y4-):focus, .DesktopUI .OTYVuJUC6q4-.PurchaseApp:hover, .DesktopUI .OTYVuJUC6q4-.PurchaseApp:focus {
     border-left: 1px solid transparent !important;
 	transition: .25s ease-out !important;
 }
 
-.DesktopUI ._2Sj4-UDM-dHSxtxwQ_Pwwz._2Sj4-UDM-dHSxtxwQ_Pwwz .lYnGtW6EEZqmYUVJH2wLC:hover {
+.DesktopUI .mT9IdiktM58-.mT9IdiktM58- .-Q70IKhkxYU-:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
 /* friends context menu */
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled:hover {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-):hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:first-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):first-child:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._14wqdluDeDnnEcg3OSLEmd .client_chat_frame .MillenniumWindow_ContextMenu .Menu .ContextMenuPopupBody .friendsui-container .PP7LM0Ow1K5qkR8WElLpt.visible.ready._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI .contextMenuItem:hover {
+._75X6HzwBhoc- .client_chat_frame .MillenniumWindow_ContextMenu :is(.Menu,.MpPJsmTR8Mc-,.cTzdmBsj0u8-) .ContextMenuPopupBody .friendsui-container .JFSzUCtMXFw-.visible.ready.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0- .contextMenuItem:hover,._75X6HzwBhoc- .client_chat_frame .MillenniumWindow_ContextMenu :is(.Menu,.MpPJsmTR8Mc-,.cTzdmBsj0u8-) .ContextMenuPopupBody .friendsui-container .JFSzUCtMXFw-.visible.ready.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0- .O19fZ13-A5w-:hover,._75X6HzwBhoc- .client_chat_frame .MillenniumWindow_ContextMenu :is(.Menu,.MpPJsmTR8Mc-,.cTzdmBsj0u8-) .ContextMenuPopupBody .friendsui-container .JFSzUCtMXFw-.visible.ready.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0- ._76JQCA2LSJ0-:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:first-child:hover {
+.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):first-child:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover, .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     border-left: 1px solid var(--minimal_dark_color) !important;
 	transition: .25s ease-out !important;
 }

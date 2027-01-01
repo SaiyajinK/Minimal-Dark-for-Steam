@@ -3,7 +3,7 @@
  * et anime l'affichage des autres menus, flèches et onglets.
  */
 
-html.MinimalDarkRootMenuMode .RootMenuBar {
+html.MinimalDarkRootMenuMode .RootMenuBar,html.MinimalDarkRootMenuMode .wea-05Lcymo-,html.MinimalDarkRootMenuMode .VDQJuFEEWG0- {
     box-sizing: border-box !important;
     flex-shrink: 0 !important;
     min-width: 0 !important;
@@ -15,11 +15,13 @@ html.MinimalDarkRootMenuMode .RootMenuBar {
 }
 
 html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
-    .RootMenuBar {
+    .RootMenuBar,html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
+    .wea-05Lcymo-,html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
+    .VDQJuFEEWG0- {
     max-width: var(--minimal-dark-root-menu-full-width) !important;
 }
 
-html.MinimalDarkRootMenuMode .SuperNav {
+html.MinimalDarkRootMenuMode .SuperNav,html.MinimalDarkRootMenuMode .TeJUR2Ktcfk- {
     box-sizing: border-box !important;
     flex-shrink: 0 !important;
     min-width: 0 !important;
@@ -39,7 +41,8 @@ html.MinimalDarkRootMenuMode .SuperNav {
 }
 
 html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
-    .SuperNav {
+    .SuperNav,html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
+    .TeJUR2Ktcfk- {
     max-width: var(--minimal-dark-super-nav-full-width) !important;
     opacity: 1 !important;
     visibility: visible !important;
@@ -49,8 +52,8 @@ html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html.MinimalDarkRootMenuMode .RootMenuBar,
-    html.MinimalDarkRootMenuMode .SuperNav {
+    html.MinimalDarkRootMenuMode .RootMenuBar,html.MinimalDarkRootMenuMode .wea-05Lcymo-,html.MinimalDarkRootMenuMode .VDQJuFEEWG0-,
+    html.MinimalDarkRootMenuMode .SuperNav,html.MinimalDarkRootMenuMode .TeJUR2Ktcfk- {
         transition-duration: 0ms !important;
         transition-delay: 0ms !important;
     }
@@ -60,6 +63,6 @@ html.MinimalDarkRootMenuMode.MinimalDarkTopbarExpanded
  * Fin d'option : affichage repliable de la barre supérieure.
  */
  
-._3Z3ohQ8-1NKnCZkbS6fvy {
+.AvYYV-KXj-0- {
     margin-left: 226px !important;
 }

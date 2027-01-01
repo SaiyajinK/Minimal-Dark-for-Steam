@@ -1,4 +1,4 @@
-._1OOQPJx0nCNP9ME9toCmV7 {
+.CXb21c2ZXTU- {
     background: var(--minimal_dark_blacker_alt) !important;
     border-top: 1px solid var(--minimal_dark_color);
     border-radius: var(--minimal_dark_corner) !important;
@@ -8,29 +8,29 @@
     margin-right: 10px !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2oeq2krreQD6wfDR7WIVT4:hover ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-._5jXgcWi-xuQ-:hover .FVX0fiKw0DU- {
     color: var(--minimal_dark_color) !important;
     border-top: 1px solid var(--minimal_dark_color);
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2oeq2krreQD6wfDR7WIVT4 ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-._5jXgcWi-xuQ- .FVX0fiKw0DU- {
     animation-delay: 0s,var(--toast-duration) !important;
     background: var(--minimal_dark_blacker_alt) !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2Rof8JJgVaPehWzOAxOJBw:hover ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-.JLa-cYppoN0-:hover .FVX0fiKw0DU- {
     color: var(--minimal_dark_color) !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7.EPgHCMOu-3njIm1yiIHJ5:hover ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-.PC8Qs-o-wb4-:hover .FVX0fiKw0DU- {
     color: var(--minimal_dark_color) !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7::before {
+.CXb21c2ZXTU-::before {
     background: transparent !important;
 }
 
-._3-H47wPl1Ng3lh7xGZOPIg:hover, ._3V6804k2yutEiF6IWg8axH:hover {
+.WRvk-2z-S7U-:hover, .nvOZwARKtWQ-:hover {
     background-color: transparent !important;
     color: var(--minimal_dark_color) !important;
 }
@@ -40,15 +40,15 @@
     border: 1px solid var(--minimal_dark_be_grey);
 }
 
-._1XTFkmspXcukxWSFz5Fn61.GroupMessageBody._21DVSDVmPUgGXuTkI2HqbO.Multiline svg path {
+._1XTFkmspXcukxWSFz5Fn61:is(.GroupMessageBody,.AfF3gz4rKks-,.mADH00zHEAo-)._21DVSDVmPUgGXuTkI2HqbO:is(.Multiline,.-IV1e5ljOFk-,.NpvX1G3u9PM-,.ho1ru92H8AU-) svg path {
     fill: var(--minimal_dark_color) !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2Rof8JJgVaPehWzOAxOJBw ._3RkGkNRNheAkoRA3migph5 svg {
+.CXb21c2ZXTU-.JLa-cYppoN0- .FVX0fiKw0DU- svg {
     visibility: hidden !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2Rof8JJgVaPehWzOAxOJBw ._3RkGkNRNheAkoRA3migph5, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup._2oeq2krreQD6wfDR7WIVT4 ._3RkGkNRNheAkoRA3migph5, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup.EPgHCMOu-3njIm1yiIHJ5 ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-.JLa-cYppoN0- .FVX0fiKw0DU-, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-)._5jXgcWi-xuQ- .FVX0fiKw0DU-, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-).PC8Qs-o-wb4- .FVX0fiKw0DU- {
     opacity: .1 !important;
     width: 50% !important;
     right: -36px !important;
@@ -61,7 +61,7 @@
     transform: scale(.3) !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7._2Rof8JJgVaPehWzOAxOJBw:hover ._3RkGkNRNheAkoRA3migph5, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup._2oeq2krreQD6wfDR7WIVT4:hover ._3RkGkNRNheAkoRA3migph5, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup.EPgHCMOu-3njIm1yiIHJ5:hover ._3RkGkNRNheAkoRA3migph5 {
+.CXb21c2ZXTU-.JLa-cYppoN0-:hover .FVX0fiKw0DU-, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-)._5jXgcWi-xuQ-:hover .FVX0fiKw0DU-, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-).PC8Qs-o-wb4-:hover .FVX0fiKw0DU- {
     background-color: var(--minimal_dark_color) !important;
 }
 
@@ -69,7 +69,7 @@
     height: 40px !important;
 }
 
-._3-H47wPl1Ng3lh7xGZOPIg, ._3V6804k2yutEiF6IWg8axH {
+.WRvk-2z-S7U-, .nvOZwARKtWQ- {
     height: 40px !important;
 }
 
@@ -77,7 +77,7 @@
     height: 40px !important;
 }
 
-._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup._2Rof8JJgVaPehWzOAxOJBw.Middle:hover, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup._2oeq2krreQD6wfDR7WIVT4.Top:hover, ._1OOQPJx0nCNP9ME9toCmV7.DesktopToastPopup.EPgHCMOu-3njIm1yiIHJ5.Bottom:hover {
+.CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-).JLa-cYppoN0-:is(.Middle,.rotRuUkbxFk-,.JLa-cYppoN0-):hover, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-)._5jXgcWi-xuQ-:is(.Top,.b5wAq2zSbDc-,.gOqxbs1wKmE-,.nu0EdzsNfaM-,._9PXqqfb933w-,.u-j7S6OKYbw-,.G3ZGrGz4qJc-,.UKS-HT-ljPo-,.jHp2alPgSbo-,._5jXgcWi-xuQ-):hover, .CXb21c2ZXTU-:is(.DesktopToastPopup,.CXb21c2ZXTU-).PC8Qs-o-wb4-:is(.Bottom,.VJbyEhOgKD8-,.Ti-54apdb-E-,.s5dfAiURI2Q-,._4Chf5ZRJxlM-,.PC8Qs-o-wb4-):hover {
     background: var(--minimal_dark_blacker) !important;
     transition: .25s ease-out !important;
 }

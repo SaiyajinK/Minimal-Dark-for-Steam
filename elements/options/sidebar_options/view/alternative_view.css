@@ -10,14 +10,14 @@
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.ReactVirtualized__Grid__innerScrollContainer > .Panel:first-child ._2sYIghGVXJr6tsQVvcryy8 {
+.ReactVirtualized__Grid__innerScrollContainer > .Panel:first-child .MSDmMwRUhl8- {
     border-top: none !important;
 }
 
-._20QAC4WMXm8qFE8waUT5oo {
+.jMO7czlJARs- {
     border-bottom: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-.friendlist.compactView .groupName {
+.friendlist:is(.compactView,.ne8a3CldZh4-) .groupName {
     padding: 0px !important;
 }

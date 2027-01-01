@@ -1,8 +1,8 @@
-body.v6.infinite_scrolling #footer.small_footer {
+body:is(.v6,.Dkzap317Nac-).infinite_scrolling #footer.small_footer {
     display: none !important;
 }
 
-body.v6 div#footer {
+body:is(.v6,.Dkzap317Nac-) div#footer {
     display: none !important;
 }
 

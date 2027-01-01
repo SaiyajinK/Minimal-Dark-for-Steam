@@ -5,7 +5,7 @@
     "use strict";
 
     /* Sélecteur commun aux fenêtres de menus créées par Steam. */
-    const MENU_SELECTOR = ".PP7LM0Ow1K5qkR8WElLpt";
+    const MENU_SELECTOR = ".JFSzUCtMXFw-";
 
     /* Nom et paramètres de l’animation définie dans le fichier CSS. */
     const ANIMATION_NAME =

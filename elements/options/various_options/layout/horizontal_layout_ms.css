@@ -4,47 +4,47 @@
     border-top: none !important;
 }
 
-.MillenniumSettings.ModalDialogPopup ._2kwFFHckg8jvnwJfg9-la8 {
+.MillenniumSettings.ModalDialogPopup .OrbQbwXDhqM- {
     flex: unset !important;
     max-width: unset !important;
     padding: 12px 16px !important;
 }
 
-.MillenniumSettings.ModalDialogPopup ._18QCu-7MTzd51UpVbYysDy {
+.MillenniumSettings.ModalDialogPopup .dJXaNmBy-Ag- {
     flex-direction: row !important;
     padding: 0 !important;
     gap: 3px !important;
 }
 
 .MillenniumSettings.ModalDialogPopup
-    ._18QCu-7MTzd51UpVbYysDy
-    ._1Hye7o1wYIfc9TE9QKRW4T {
+    .dJXaNmBy-Ag-
+    .hMFxgFd052k- {
     display: none !important;
 }
 
-.MillenniumSettings.ModalDialogPopup .OX7USkJ5dDP_icD00Gal6 {
+.MillenniumSettings.ModalDialogPopup .DzZHob0k3yg- {
     width: unset !important;
     max-width: unset !important;
 }
 
-._1-vlriAtKYDViAEunue4VO:not(._2DpXjzK3WWsOtUWUrcuOG7):hover {
+.rB0bL-tvRQQ-:not(.mSrabfQ3MsQ-):hover {
     height: 6px !important;
 	margin-bottom: 10px !important;
     margin-right: 10px !important;
 }
 
-.MillenniumSettings.ModalDialogPopup .OX7USkJ5dDP_icD00Gal6 {
+.MillenniumSettings.ModalDialogPopup .DzZHob0k3yg- {
     margin-top: -0.1rem !important;
     border-radius: 0 !important;
 }
 
 /* Steam settings tabs */
-.PagedSettingsDialog {
+.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio- {
     flex-direction: column !important;
     background: var(--minimal_dark_blacker_alt) !important;
 }
 
-.PagedSettingsDialog .PagedSettingsDialog_PageListColumn {
+:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .PagedSettingsDialog_PageListColumn,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .OrbQbwXDhqM-,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .bJnp2JbJE5I- {
     width: 100% !important;
     min-width: 0 !important;
     max-width: none !important;
@@ -53,7 +53,7 @@
     box-sizing: border-box !important;
 }
 
-.PagedSettingsDialog .PagedSettingsDialog_PageList {
+:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .PagedSettingsDialog_PageList,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .dJXaNmBy-Ag-,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .tDi3vkWVNT8- {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: wrap !important;
@@ -64,14 +64,14 @@
 	margin: 10px !important;
 }
 
-.PagedSettingsDialog .PagedSettingsDialog_PageListItem {
+:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .PagedSettingsDialog_PageListItem,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) .rB0bL-tvRQQ-,:is(.PagedSettingsDialog,.mORFK1ZCuIg-,.nLLXnhj6lvY-,.XmRaTX9nRio-) ._2z011FprYp4- {
     flex: 0 0 auto !important;
     white-space: nowrap !important;
     margin-bottom: 10px !important;
     margin-right: 10px !important;
 }
 
-.PagedSettingsDialog > :not(.PagedSettingsDialog_PageListColumn) {
+.PagedSettingsDialog > :not(:is(.PagedSettingsDialog_PageListColumn,.OrbQbwXDhqM-,.bJnp2JbJE5I-)),.mORFK1ZCuIg- > :not(:is(.PagedSettingsDialog_PageListColumn,.OrbQbwXDhqM-,.bJnp2JbJE5I-)),.nLLXnhj6lvY- > :not(:is(.PagedSettingsDialog_PageListColumn,.OrbQbwXDhqM-,.bJnp2JbJE5I-)),.XmRaTX9nRio- > :not(:is(.PagedSettingsDialog_PageListColumn,.OrbQbwXDhqM-,.bJnp2JbJE5I-)) {
     width: 100% !important;
     min-width: 0 !important;
     max-width: none !important;
@@ -79,6 +79,6 @@
     box-sizing: border-box !important;
 }
 
-._1Hye7o1wYIfc9TE9QKRW4T {
+.hMFxgFd052k- {
     display: none !important;
 }
