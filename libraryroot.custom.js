@@ -82,14 +82,14 @@ import('./elements/options_preview.js')
             }
 
             const items = [
-                ...document.querySelectorAll(".contextMenuItem")
+                ...document.querySelectorAll(":is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-)")
             ];
 
             if (!items.length) return;
 
             const visibleLibraryMenus = [
                 ...document.querySelectorAll(
-                    ".LibraryContextMenu.visible"
+                    ":is(.LibraryContextMenu,.fXk6dtUE8Qc-).visible"
                 )
             ];
 
@@ -115,7 +115,7 @@ import('./elements/options_preview.js')
             }
 
             const menu = document.querySelector(
-                ".contextMenuContents"
+                ":is(.contextMenuContents,.OFr-eEHnljA-,.n2n5yuvfD-s-)"
             );
 
             if (menu) {
@@ -333,7 +333,7 @@ import('./elements/options_preview.js')
 
     function getSubMessage() {
         return document.querySelector(
-            ".PlayNextSuggestions .RecentGameFooter .PortraitMessage.SubMessage"
+            ":is(.PlayNextSuggestions,.IshZxlCqRzI-) :is(.RecentGameFooter,.tl3IX5nnQlU-) :is(.PortraitMessage,.UezQQmp7WEg-):is(.SubMessage,.fm-HkOElLLc-,.ZZkmNwpwp2o-)"
         );
     }
 
@@ -351,14 +351,14 @@ import('./elements/options_preview.js')
 
     function enableSmallMarquee() {
         const footer = document.querySelector(
-            ".LibraryDisplaySizeSmall .PlayNextSuggestions .RecentGameFooter"
+            ".LibraryDisplaySizeSmall :is(.PlayNextSuggestions,.IshZxlCqRzI-) :is(.RecentGameFooter,.tl3IX5nnQlU-)"
         );
 
         if (!footer) return;
 
-        const steamMarquee = footer.querySelector(".Marquee");
-        const steamContent = steamMarquee?.querySelector(".Content");
-        const sub = footer.querySelector(".PortraitMessage.SubMessage.Short");
+        const steamMarquee = footer.querySelector(":is(.Marquee,.a9zkRcjxt5c-)");
+        const steamContent = steamMarquee?.querySelector(":is(.Content,.hb8I9nrUVgQ-,.d2EnQhrLBGU-,.TwCeEUEw3bU-,.OlUflhAbxv4-,._5TOP1rhjK9g-,.IHFgWI28RyQ-,.TnxZW77DWnQ-,.NEo8X8QqZw4-,.a1l1nhz8GFU-,.yqOJBWCE-es-,.ZhujcVkN24g-,.HBoQhL-6o2c-,.TNVPWMxhRBU-,.mD402PM9LNI-,.-K9zwTpW3Rs-,.WlX0BwO2rYs-,.fB5YR-MLIdY-,.WKgRiS6f9K0-,.vh0iw1lL5CY-,._8wLjaxcCiKw-,.K2RCdxL7znE-,.DWq1gCb5dGw-,.NUhUIrA3kZQ-,.T-dHAYRCQio-,.T1MyykVzIpg-,.my-wZxftrYo-)");
+        const sub = footer.querySelector(":is(.PortraitMessage,.UezQQmp7WEg-):is(.SubMessage,.fm-HkOElLLc-,.ZZkmNwpwp2o-):is(.Short,._7xp63RS5D18-,.Hws2Ycy-bdo-)");
 
         if (!sub || !steamMarquee || !steamContent) return;
         if (sub.querySelector(".md-submessage-marquee")) return;
@@ -435,13 +435,13 @@ import('./elements/options_preview.js')
     }
 
     style.textContent = `
-        .LibraryDisplaySizeSmall .PlayNextSuggestions
-        .RecentGameFooter > .PortraitMessage {
+        .LibraryDisplaySizeSmall :is(.PlayNextSuggestions,.IshZxlCqRzI-)
+        :is(.RecentGameFooter,.tl3IX5nnQlU-) > :is(.PortraitMessage,.UezQQmp7WEg-) {
             width: calc(100% - 7px) !important;
         }
 
-        .LibraryDisplaySizeSmall .PlayNextSuggestions
-        .RecentGameFooter .PortraitMessage.SubMessage.Short {
+        .LibraryDisplaySizeSmall :is(.PlayNextSuggestions,.IshZxlCqRzI-)
+        :is(.RecentGameFooter,.tl3IX5nnQlU-) :is(.PortraitMessage,.UezQQmp7WEg-):is(.SubMessage,.fm-HkOElLLc-,.ZZkmNwpwp2o-):is(.Short,._7xp63RS5D18-,.Hws2Ycy-bdo-) {
             width: 213px !important;
             white-space: nowrap !important;
             overflow: hidden !important;
@@ -497,10 +497,10 @@ import('./elements/options_preview.js')
             !(event.target instanceof Element)
         ) return;
 
-        const tab = event.target.closest("._7AlhCx3XGzBeIrQaCneUD");
-        if (!tab || event.target.closest("._19axKcqYRuaJ8vdYKYmtTQ")) return;
+        const tab = event.target.closest("._9i6wly5eFP8-");
+        if (!tab || event.target.closest("._7Ncqx72nJZs-")) return;
 
-        const link = tab.querySelector("._19axKcqYRuaJ8vdYKYmtTQ");
+        const link = tab.querySelector("._7Ncqx72nJZs-");
         if (!link) return;
 
         event.preventDefault();
