@@ -23,32 +23,32 @@
     stroke-width: 8px !important;
 }
 
-.friendsui-container .title-area-icon .SVGIcon_X_Line line {
+.friendsui-container .title-area-icon :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_topgrey) !important;
     transition: .25s ease-out !important;
 }
 
-.friendsui-container .title-area-icon:hover .SVGIcon_X_Line line {
+.friendsui-container .title-area-icon:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: white !important;
     transition: .25s ease-out !important;
 }
 
-.friendsui-container .title-area-icon:active .SVGIcon_X_Line line {
+.friendsui-container .title-area-icon:active :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: white !important;
     transition: .25s ease-out !important;
 }
 
-.title-area-icon:hover .SVGIcon_Button rect, /*.title-area-icon:hover .SVGIcon_Button line*/, .title-area-icon:hover .SVGIcon_Button polyline {
+.title-area-icon:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) rect, /*.title-area-icon:hover .SVGIcon_Button line*/, .title-area-icon:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) polyline {
     stroke: var(--minimal_dark_color) !important;
     transition: stroke .15s ease-out;
 }
 
-.title-area-icon:hover .SVGIcon_Button rect, .title-area-icon:hover .SVGIcon_Button line, .title-area-icon:hover .SVGIcon_Button polyline {
+.title-area-icon:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) rect, .title-area-icon:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) line, .title-area-icon:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) polyline {
     stroke: var(--minimal_dark_color) !important;
     transition: stroke .15s ease-out;
 }
 
-.title-area-icon:active .SVGIcon_Button rect, .title-area-icon:active .SVGIcon_Button line, .title-area-icon:active .SVGIcon_Button polyline {
+.title-area-icon:active :is(.SVGIcon_Button,.-eVfE6paXhA-) rect, .title-area-icon:active :is(.SVGIcon_Button,.-eVfE6paXhA-) line, .title-area-icon:active :is(.SVGIcon_Button,.-eVfE6paXhA-) polyline {
     stroke: white !important;
     transition: stroke .15s ease-out;
 }
@@ -251,7 +251,7 @@
     transition: all .25s ease-in-out !important;
 }
 
-.FriendsListChatSection.ChatRoomListContainerParent.Collapsed .chatRoomListContainer {
+.FriendsListChatSection.ChatRoomListContainerParent:is(.Collapsed,.eC8vHdft-BQ-,.B2AQ1VG-f9Y-,.GV51N5K9VR8-,.Rqg2fPDJ-Ro-,.VUBGRsk3LJY-,._1dYGeZbWvl8-,.emVI33ggFlI-) .chatRoomListContainer {
     height: auto !important;
     max-height: 0px !important;
     transition: all .25s ease-in-out !important;
@@ -403,7 +403,7 @@
     color: #fff;
 }
 
-.VoiceToggle.Inactive:hover {
+.VoiceToggle:is(.Inactive,.kri0LGuE3bs-,.qZoVd6oqfFA-,.RvM8Qziexv0-,.dq-YzQ52-MI-):hover {
     background-color: var(--minimal_dark_be_grey);
 }
 
@@ -417,27 +417,27 @@
     background-color: var(--minimal_dark_black);
 }
 
-.DialogContent, .DialogContentTransition {
+.DialogContent,.PNnrjigc60E-, .DialogContentTransition {
     background: var(--minimal_dark_blacker_alt) !important;
     user-select: none;
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-button.DialogButton {
+button.DialogButton,button.v23YCbae3-M-,button._1DdCapSLcLM- {
     background: var(--minimal_dark_blacker_alt) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-button.DialogButton:hover, button.DialogButton.gpfocus {
+button.DialogButton:hover,button.v23YCbae3-M-:hover,button._1DdCapSLcLM-:hover, button:is(.DialogButton,.v23YCbae3-M-,._1DdCapSLcLM-).gpfocus {
     background: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_color) !important;
     border-radius: var(--minimal_dark_corner) !important;
 	color: var(--minimal_dark_color) !important;
 }
 
-button.DialogButton:active, button.DialogButton.gpfocus {
+button.DialogButton:active,button.v23YCbae3-M-:active,button._1DdCapSLcLM-:active, button:is(.DialogButton,.v23YCbae3-M-,._1DdCapSLcLM-).gpfocus {
     background: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_color) !important;
     border-radius: var(--minimal_dark_corner) !important;
@@ -445,14 +445,14 @@ button.DialogButton:active, button.DialogButton.gpfocus {
 	box-shadow: inset 0 0 8px #000000c2 !important;
 }
 
-.DialogTextInputBase:not(:disabled):hover {
+.DialogTextInputBase:not(:disabled):hover,.YyJ0uMc319A-:not(:disabled):hover {
     background: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_color) !important;
     border-radius: var(--minimal_dark_corner);
     /* color: var(--minimal_dark_color) !important; */
 }
 
-.DesktopUI .DialogTextInputBase:focus, .DialogTextInputBase:focus-within {
+.DesktopUI .DialogTextInputBase:focus,.DesktopUI .YyJ0uMc319A-:focus, .DialogTextInputBase:focus-within,.YyJ0uMc319A-:focus-within {
     background: var(--minimal_dark_blacker);
     box-shadow: inset 1px 1px 4px #000a;
     padding-left: 11px;
@@ -469,7 +469,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
 
 /* context menu ? */
 
-.friendsui-container .contextMenuItem {
+.friendsui-container .contextMenuItem,.friendsui-container .O19fZ13-A5w-,.friendsui-container ._76JQCA2LSJ0- {
 	border-top:0 !important;
 	color: var(--minimal_dark_less_white) !important;
 }
@@ -482,11 +482,11 @@ button.DialogButton:active, button.DialogButton.gpfocus {
 	color: var(--minimal_dark_light_blue);
 }
 
-.friendsui-container .contextMenuItem:hover {
+.friendsui-container .contextMenuItem:hover,.friendsui-container .O19fZ13-A5w-:hover,.friendsui-container ._76JQCA2LSJ0-:hover {
     color: var(--minimal_dark_color) !important;
 }
 
-.friendsui-container .contextMenuItem, .friendsui-container .contextMenuItem:hover, .friendsui-container .contextMenuItem._1KPWUt7wYWSfD3V7sYpsyT {
+.friendsui-container .contextMenuItem,.friendsui-container .O19fZ13-A5w-,.friendsui-container ._76JQCA2LSJ0-, .friendsui-container .contextMenuItem:hover,.friendsui-container .O19fZ13-A5w-:hover,.friendsui-container ._76JQCA2LSJ0-:hover, .friendsui-container :is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-)._1KPWUt7wYWSfD3V7sYpsyT {
     background: var(--minimal_dark_be_grey);
 }
 
@@ -509,7 +509,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     background-position: 4px 4px;
 }
 
-.chattabs_CloseButton_7gMwY:hover .SVGIcon_X_Line line {
+.chattabs_CloseButton_7gMwY:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_red2);
     stroke-width: 30px;
 }
@@ -558,15 +558,15 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     display: none;
 }
 
-.chatRoomButton .SVGIcon_Button {
+.chatRoomButton .SVGIcon_Button,.chatRoomButton .-eVfE6paXhA- {
     fill: var(--minimal_dark_be_grey) !important;
 }
 
-.inviteAnotherFriendButton .SVGIcon_Button line, .chatRoomButton .SVGIcon_Button line {
+.inviteAnotherFriendButton :is(.SVGIcon_Button,.-eVfE6paXhA-) line, .chatRoomButton :is(.SVGIcon_Button,.-eVfE6paXhA-) line {
     stroke: var(--minimal_dark_be_grey) !important;
 }
 
-.inviteAnotherFriendButton:hover .SVGIcon_Button line, .chatRoomButton:hover:not(.Disabled) .SVGIcon_Button line {
+.inviteAnotherFriendButton:hover :is(.SVGIcon_Button,.-eVfE6paXhA-) line, .chatRoomButton:hover:not(:is(.Disabled,.JalOXR9g2jc-,.W-krBS4he0U-,.RZzG8v9ESLw-,.WRThY3KsoNQ-,.Z8SqNH6Xj8g-,._6nPsce1db34-,.BEDtAUAYFto-,._6djMSRnhbFM-,.mIAxC7mq9-I-,.F1dn1GyhE2I-,.Ni0MM7BhFMA-,.fD-noatr3M4-,.XDD7K8PX-LU-,.ILN1PeHz4vU-,.kG4N8oiCjH8-,.nlOl4wYpVYA-,.h-6omscqZ1U-,._1WF1Jhm8u-E-,.rPlDZ1xmEm8-,.EZAjHJ2-Hpw-,.HoHRxDWpJkw-,.Jsnh9z4uM0Q-,.w0JrdYGNpkE-,.Ln--Xddyrmk-,.ho6xL8OGVB4-,.apJ9YvEIT9k-,.WkN-r5HaIPQ-,.V7TvMvONeOw-,.X8q-iPdWKKw-,._3xlF3xf0oqs-,.YniigT4Mjwk-,.kYhvrBYF18c-,.m00qCyu6puQ-,.RUhDZI-li7U-,.TjMqoWzoLY4-,._2rKrqFXhAJM-,._8cNcWBbOI1g-,.bCgE577BMXA-,.oR82wsgRuD0-,.tZJ0p3KkoMw-,.BGPoTLqpmt8-)) :is(.SVGIcon_Button,.-eVfE6paXhA-) line {
     stroke: var(--minimal_dark_color) !important;
 }
 
@@ -595,11 +595,11 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     background: var(--minimal_dark_black) !important;
 }
 
-.DialogTextInputBase:disabled, .DialogTextInputBase:read-only {
+.DialogTextInputBase:disabled,.YyJ0uMc319A-:disabled, .DialogTextInputBase:read-only,.YyJ0uMc319A-:read-only {
     color: var(--minimal_dark_progress_bar) !important;
 }
 
-.inviteAnotherFriendButton:hover, .chatRoomButton:hover:not(.Disabled) .SVGIcon_Button:hover {
+.inviteAnotherFriendButton:hover, .chatRoomButton:hover:not(:is(.Disabled,.JalOXR9g2jc-,.W-krBS4he0U-,.RZzG8v9ESLw-,.WRThY3KsoNQ-,.Z8SqNH6Xj8g-,._6nPsce1db34-,.BEDtAUAYFto-,._6djMSRnhbFM-,.mIAxC7mq9-I-,.F1dn1GyhE2I-,.Ni0MM7BhFMA-,.fD-noatr3M4-,.XDD7K8PX-LU-,.ILN1PeHz4vU-,.kG4N8oiCjH8-,.nlOl4wYpVYA-,.h-6omscqZ1U-,._1WF1Jhm8u-E-,.rPlDZ1xmEm8-,.EZAjHJ2-Hpw-,.HoHRxDWpJkw-,.Jsnh9z4uM0Q-,.w0JrdYGNpkE-,.Ln--Xddyrmk-,.ho6xL8OGVB4-,.apJ9YvEIT9k-,.WkN-r5HaIPQ-,.V7TvMvONeOw-,.X8q-iPdWKKw-,._3xlF3xf0oqs-,.YniigT4Mjwk-,.kYhvrBYF18c-,.m00qCyu6puQ-,.RUhDZI-li7U-,.TjMqoWzoLY4-,._2rKrqFXhAJM-,._8cNcWBbOI1g-,.bCgE577BMXA-,.oR82wsgRuD0-,.tZJ0p3KkoMw-,.BGPoTLqpmt8-)) .SVGIcon_Button:hover,.chatRoomButton:hover:not(:is(.Disabled,.JalOXR9g2jc-,.W-krBS4he0U-,.RZzG8v9ESLw-,.WRThY3KsoNQ-,.Z8SqNH6Xj8g-,._6nPsce1db34-,.BEDtAUAYFto-,._6djMSRnhbFM-,.mIAxC7mq9-I-,.F1dn1GyhE2I-,.Ni0MM7BhFMA-,.fD-noatr3M4-,.XDD7K8PX-LU-,.ILN1PeHz4vU-,.kG4N8oiCjH8-,.nlOl4wYpVYA-,.h-6omscqZ1U-,._1WF1Jhm8u-E-,.rPlDZ1xmEm8-,.EZAjHJ2-Hpw-,.HoHRxDWpJkw-,.Jsnh9z4uM0Q-,.w0JrdYGNpkE-,.Ln--Xddyrmk-,.ho6xL8OGVB4-,.apJ9YvEIT9k-,.WkN-r5HaIPQ-,.V7TvMvONeOw-,.X8q-iPdWKKw-,._3xlF3xf0oqs-,.YniigT4Mjwk-,.kYhvrBYF18c-,.m00qCyu6puQ-,.RUhDZI-li7U-,.TjMqoWzoLY4-,._2rKrqFXhAJM-,._8cNcWBbOI1g-,.bCgE577BMXA-,.oR82wsgRuD0-,.tZJ0p3KkoMw-,.BGPoTLqpmt8-)) .-eVfE6paXhA-:hover {
     fill: var(--minimal_dark_color) !important;
     /* border: 1px solid var(--minimal_dark_color) !important; */
 }
@@ -622,7 +622,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     stroke: var(--minimal_dark_color) !important;
 }
 
-.FriendsListChatSection.ChatRoomListContainerParent.Collapsed .ToggleGroupChatList .SVGIcon_DoubleArrow {
+.FriendsListChatSection.ChatRoomListContainerParent:is(.Collapsed,.eC8vHdft-BQ-,.B2AQ1VG-f9Y-,.GV51N5K9VR8-,.Rqg2fPDJ-Ro-,.VUBGRsk3LJY-,._1dYGeZbWvl8-,.emVI33ggFlI-) .ToggleGroupChatList .SVGIcon_DoubleArrow {
     transform: rotateZ(90deg);
     transition: all .2s ease-in-out;
 }
@@ -673,7 +673,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     color: var(--minimal_dark_browser_overlay_close) !important;
 }
 
-.friendsui-container .SVGIcon_Pin.Pinned .head {
+.friendsui-container .SVGIcon_Pin:is(.Pinned,.WDDWhIVol3M-,._3YVjUqbGwAQ-,.TgE3m4gogBk-) .head {
     fill: var(--minimal_dark_red2) !important;
 }
 .friendsui-container .SVGIcon_Pin .head {
@@ -740,7 +740,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     line-height: 29px !important;
 }
 
-.friendlistListContainer .friend .avatarHolder .avatarStatus, .FriendNotificationsDialog .friend .avatarHolder .avatarStatus {
+.friendlistListContainer .friend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.friendlistListContainer .friend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.friendlistListContainer .friend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20-, .FriendNotificationsDialog .friend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.FriendNotificationsDialog .friend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.FriendNotificationsDialog .friend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     /* display: block; */
 	display: none !important;
     position: absolute;
@@ -783,12 +783,12 @@ button.DialogButton:active, button.DialogButton.gpfocus {
 	box-shadow: none !important;
 }
 
-.ingame ._1yIzy56YfJIliF6ykwhP2r {
+:is(.ingame,.KyChXFxK0cQ-) ._1yIzy56YfJIliF6ykwhP2r {
     /* background: linear-gradient(to bottom, #8cd61d 0%, #a1f410 30%, #a1f410 70%, #8cd61d 100%) !important; */
     background: transparent !important;
 }
 
-.ingame.awayOrSnooze ._1yIzy56YfJIliF6ykwhP2r {
+:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze ._1yIzy56YfJIliF6ykwhP2r {
     /* background: orange !important; */
 	background: transparent !important;
 }
@@ -803,7 +803,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     background: transparent !important;
 }
 
-.chattabs_ChatTabContent_Friend_2ZiZ7 .friend .avatarHolder .avatarStatus {
+.chattabs_ChatTabContent_Friend_2ZiZ7 .friend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.chattabs_ChatTabContent_Friend_2ZiZ7 .friend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.chattabs_ChatTabContent_Friend_2ZiZ7 .friend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     right: 1px !important;
     top: 1px !important;
     width: 6px !important;
@@ -947,7 +947,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.inviteAnotherFriendButton:hover .SVGIcon_Button {
+.inviteAnotherFriendButton:hover .SVGIcon_Button,.inviteAnotherFriendButton:hover .-eVfE6paXhA- {
     fill: var(--minimal_dark_color) !important;
 }
 
@@ -956,7 +956,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     background: none !important;
 }
 
-._1IEiKQnjHpIv-m601y6hvP:not(._2GM2kkVRqL-SdkG4oQjUzY) .SVGIcon_Button.SVGIcon_Submit path {
+._1IEiKQnjHpIv-m601y6hvP:not(._2GM2kkVRqL-SdkG4oQjUzY) :is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Submit path {
     fill: var(--minimal_dark_color) !important;
 }
 
@@ -980,7 +980,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     background: var(--minimal_dark_blacker) !important;
 }
 
-._1IEiKQnjHpIv-m601y6hvP:not(._2GM2kkVRqL-SdkG4oQjUzY) .SVGIcon_Button.SVGIcon_Submit path:hover {
+._1IEiKQnjHpIv-m601y6hvP:not(._2GM2kkVRqL-SdkG4oQjUzY) :is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Submit path:hover {
     fill: var(--minimal_dark_color) !important;
     filter: brightness(1.25) !important;
 }
@@ -1017,11 +1017,11 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     fill: var(--minimal_dark_color) !important;
 }
 
-.friendSearchClear .SVGIcon_X_Line line {
+.friendSearchClear :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_red2) !important;
 }
 
-.friendSearchClear .SVGIcon_X_Line:hover line {
+.friendSearchClear :is(.SVGIcon_X_Line,.NjtHVWI4a6c-):hover line {
     stroke: var(--minimal_dark_red2) !important;
 }
 
@@ -1044,7 +1044,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     transition: .25s ease-out !important;
 }
 
-.friend.quickAccessFriend .playerNameQuickAccessContainer .playerName {
+.friend.quickAccessFriend .playerNameQuickAccessContainer .playerName,.friend.quickAccessFriend .playerNameQuickAccessContainer .DiM-YEuAiRQ- {
     padding-top: 17px !important;
 }
 
@@ -1071,7 +1071,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     border: 1px solid #808080bf;
 }
 
-.quickAccessFriends .friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive {
+.quickAccessFriends .friendStatusHover:is(.ingame,.KyChXFxK0cQ-):hover, .friendStatusHover:is(.ingame,.KyChXFxK0cQ-).Friend_ContextMenuActive {
     border: 1px solid rgb(227 255 194 / 40%);
 }
 
@@ -1083,7 +1083,7 @@ button.DialogButton:active, button.DialogButton.gpfocus {
     color: var(--minimal_dark_progress_bar) !important;
 }
 
-.friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive {
+.friendStatusHover:is(.ingame,.KyChXFxK0cQ-):hover, .friendStatusHover:is(.ingame,.KyChXFxK0cQ-).Friend_ContextMenuActive {
     border: 1px solid rgb(227 255 194 / 40%) !important;
     border-radius: var(--minimal_dark_corner) !important;
 	transition: .25s ease-out !important;
@@ -1283,21 +1283,21 @@ html.web_chat_frame body {
 	padding: 10px !important;
 }
 
-button.DialogButton.Primary {
+button.DialogButton:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-),button.v23YCbae3-M-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-),button._1DdCapSLcLM-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-) {
     background: var(--minimal_dark_blacker_alt) !important;
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     color: #dfe3e6 !important;
 }
 
-button.DialogButton.Primary:hover {
+button.DialogButton:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):hover,button.v23YCbae3-M-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):hover,button._1DdCapSLcLM-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):hover {
     background: var(--minimal_dark_blacker) !important;
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_color) !important;
     color: var(--minimal_dark_color) !important;
 }
 
-button.DialogButton.Primary:active {
+button.DialogButton:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):active,button.v23YCbae3-M-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):active,button._1DdCapSLcLM-:is(.Primary,.Q2WWmqHd7Do-,._3UP7lu7R3VU-,.G9YaLqITcqc-):active {
     background: var(--minimal_dark_blacker) !important;
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_color) !important;
@@ -1362,7 +1362,7 @@ button.DialogButton.Primary:active {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.inviteAnotherFriendButton .SVGIcon_Button {
+.inviteAnotherFriendButton .SVGIcon_Button,.inviteAnotherFriendButton .-eVfE6paXhA- {
     fill: var(--minimal_dark_be_grey) !important;
 }
 
@@ -1383,7 +1383,7 @@ button.DialogButton.Primary:active {
     margin-top: 14px !important;
 }
 
-._18EIcuUAoTtqjzcDzsTcdy:hover .SVGIcon_X_Line line {
+._18EIcuUAoTtqjzcDzsTcdy:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_red2) !important;
 }
 
@@ -1551,7 +1551,7 @@ button.DialogButton.Primary:active {
     opacity: 0 !important;
 }
 
-.AvatarAndUser {
+.AvatarAndUser,.SndvjV9f0zM- {
     padding-left: 26px !important;
     padding-top: 9px !important;
     padding-bottom: 0px !important;
@@ -1598,11 +1598,11 @@ button.DialogButton.Primary:active {
     margin-left: 0px !important;
 }
 
-.friendlistListContainer .friend .avatarHolder {
+.friendlistListContainer .friend .avatarHolder,.friendlistListContainer .friend .smhvevvCFp8- {
     padding-top: 3px !important;
 }
 
-.friendlistListContainer .friend.ingame .labelHolder {
+.friendlistListContainer .friend:is(.ingame,.KyChXFxK0cQ-) .labelHolder {
     /* padding-top: 6px !important; */
     padding-top: 4px !important;
 	padding-bottom: 5px !important;
@@ -1614,7 +1614,7 @@ button.DialogButton.Primary:active {
     transition: .25s ease-out !important;
 }
 
-.friendlistListContainer .friend.ingame.awayOrSnooze .labelHolder {
+.friendlistListContainer .friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .labelHolder {
     padding-top: 8px !important;
     transform: translate(0px, -3px) !important;
 }
@@ -1690,25 +1690,25 @@ button.DialogButton.Primary:active {
     padding-left: 14px !important;
 }
 
-._3Ule3rolhZJiBN4yNNtk1s {
+.pvP8JT4e7EA- {
     background-color: var(--minimal_dark_blacker) !important;
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-._3Ule3rolhZJiBN4yNNtk1s .RVIs84dAE6wHcjH9tkinc {
+.pvP8JT4e7EA- .kzKCSSWaRZ4- {
     background: var(--minimal_dark_blacker_alt) !important;
     border-radius: var(--minimal_dark_corner) !important;
     border: transparent !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz {
+.CKeTo7GUttw- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
     margin-right: 10px !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz:before, ._2XZq-_f6npaQdAgeRzKIkz:last-of-type:after {
+.CKeTo7GUttw-:before, .CKeTo7GUttw-:last-of-type:after {
     background: transparent !important;
 }
 
@@ -1716,20 +1716,20 @@ button.DialogButton.Primary:active {
     overflow-x: initial !important;
 }
 
-._2QPdq7GZ_03AD1ioPixVXW {
+.tJCpCo5r9dY- {
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 	transition: all 0.2s ease-out !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz:hover:not(.Yd-DsWkYiFiYwpci--Yk_) {
+.CKeTo7GUttw-:hover:not(.vkipGY2XbEk-) {
     background-color: var(--minimal_dark_black) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     transition: all 0.2s ease-out !important;
     border-bottom: 1px solid var(--minimal_dark_color) !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_:hover {
+.CKeTo7GUttw-.vkipGY2XbEk-:hover {
     background-color: var(--minimal_dark_black) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
@@ -1737,7 +1737,7 @@ button.DialogButton.Primary:active {
 	border-bottom: 1px solid var(--minimal_dark_color) !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_ {
+.CKeTo7GUttw-.vkipGY2XbEk- {
     background: radial-gradient(circle, rgba(2,0,36,0) -147%, rgba(26, 26, 26, .1) 100%) !important;
     border: 1px solid var(--minimal_dark_color) !important;
     border-radius: var(--minimal_dark_corner) !important;
@@ -1745,36 +1745,36 @@ button.DialogButton.Primary:active {
     transition: all 0.2s ease-out !important;
 }
 
-.RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy):focus .SVGIcon_Button.SVGIcon_Submit path, .RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy):hover .SVGIcon_Button.SVGIcon_Submit path, .RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy) .SVGIcon_Button.SVGIcon_Submit path {
+.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-):focus :is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Submit path, .kzKCSSWaRZ4-:not(._4X5-n9MaD8g-):hover :is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Submit path, .kzKCSSWaRZ4-:not(._4X5-n9MaD8g-) :is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Submit path {
     fill: var(--minimal_dark_color) !important;
 }
 
-.Aupswi7-c-w3XwNO5cp2i:hover, .Aupswi7-c-w3XwNO5cp2i:focus {
+._1zsmA-mI3cU-:hover, ._1zsmA-mI3cU-:focus {
     background-color: var(--minimal_dark_be_grey) !important;
     color: #fff;
 }
 
-.RVIs84dAE6wHcjH9tkinc {
+.kzKCSSWaRZ4- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-._1DsumfIa3MlkzUV9EXY5W9.online ._2n0EiKMGRP-r_BI5tDtttu {
+.SF1sJnuMqxw-.online .rALHh8gNXzk- {
     color: orange !important;
 }
 
-.online .awayOrSnooze .nOdcT-MoOaXGePXLyPe0H {
+.online .awayOrSnooze .DiM-YEuAiRQ- {
     color: #f7a24b !important;
 }
 
-.online .awayOrSnooze ._2Ri005Wg_uXDTa71kdRbcN {
+.online .awayOrSnooze .KzNkmPbkAaI- {
     color: #cd9a5a !important;
 }
 
-._1DsumfIa3MlkzUV9EXY5W9.in-game ._2n0EiKMGRP-r_BI5tDtttu {
+.SF1sJnuMqxw-.in-game .rALHh8gNXzk- {
     color: orange !important;
 }
 
-.GreenEnvelopeMenu, .PP7LM0Ow1K5qkR8WElLpt {
+.GreenEnvelopeMenu, .JFSzUCtMXFw- {
     background: var(--minimal_dark_blacker_alt) !important;
 	border-radius: var(--minimal_dark_corner) !important;
 	padding: 0px !important;
@@ -1804,27 +1804,27 @@ button.DialogButton.Primary:active {
     color: orange !important;
 }
 
-.ingame.awayOrSnooze ._1k82NiWym4STegDGxRBHz2, .ingame ._1k82NiWym4STegDGxRBHz2, .ingame ._1k82NiWym4STegDGxRBHz2 a, .ingame ._1k82NiWym4STegDGxRBHz2 a:hover, .ingame ._1k82NiWym4STegDGxRBHz2 a:active, .ingame ._1k82NiWym4STegDGxRBHz2 a:visited {
+:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze ._1k82NiWym4STegDGxRBHz2, :is(.ingame,.KyChXFxK0cQ-) ._1k82NiWym4STegDGxRBHz2, :is(.ingame,.KyChXFxK0cQ-) ._1k82NiWym4STegDGxRBHz2 a, :is(.ingame,.KyChXFxK0cQ-) ._1k82NiWym4STegDGxRBHz2 a:hover, :is(.ingame,.KyChXFxK0cQ-) ._1k82NiWym4STegDGxRBHz2 a:active, :is(.ingame,.KyChXFxK0cQ-) ._1k82NiWym4STegDGxRBHz2 a:visited {
     color: #91c257 !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.online.awayOrSnooze ._1SWhpi9ByGQrwHGQgTJCF5, ._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.online.awayOrSnooze ._3c5GOobmMUyjAWTosaUKUS {
+.vOGePKVOcl4- .gVMK7GEJtxc-.online.awayOrSnooze ._0xFogIlBXL0-, .vOGePKVOcl4- .gVMK7GEJtxc-.online.awayOrSnooze .VuzjFfrri28- {
     color: #f7a24b !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.online.awayOrSnooze ._2-pwJCHlrc7zxN4iup2TR7 ._1FgWIOIaRCAekjhGj0zFWq {
+.vOGePKVOcl4- .gVMK7GEJtxc-.online.awayOrSnooze .y9n13dnyfCw- .Ggu8D-7EzqA- {
     color: orange !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.in-game.awayOrSnooze .qiP8aEgNz331tt6X4NMNW:not(._2TAWSrfSd1CiZ9WSYsc69c) ._2VUw8xyYCaD1WduLCK3nlW, ._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.in-game.awayOrSnooze .qiP8aEgNz331tt6X4NMNW.h_So5GaEfmXOgB9hCC0Is ._2VUw8xyYCaD1WduLCK3nlW {
+.vOGePKVOcl4- .gVMK7GEJtxc-.in-game.awayOrSnooze .yVNUkOCIdd4-:not(._1m1KTkH3GjI-) .yjHG9mbKfm4-, .vOGePKVOcl4- .gVMK7GEJtxc-.in-game.awayOrSnooze .yVNUkOCIdd4-.mwHzy7NJhJk- .yjHG9mbKfm4- {
     color: #f7a24b !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._2jZ0A5VjGTNGTQm03FbLrF.in-game.awayOrSnooze ._2-pwJCHlrc7zxN4iup2TR7 ._1FgWIOIaRCAekjhGj0zFWq {
+.vOGePKVOcl4- .gVMK7GEJtxc-.in-game.awayOrSnooze .y9n13dnyfCw- .Ggu8D-7EzqA- {
     color: orange !important;
 }
 
-.RVIs84dAE6wHcjH9tkinc._3zOBeq5W4cNK3lRz_7aroW, .RVIs84dAE6wHcjH9tkinc.Aupswi7-c-w3XwNO5cp2i {
+.kzKCSSWaRZ4-.KRQYA30hbUE-, .kzKCSSWaRZ4-._1zsmA-mI3cU- {
     background-color: var(--minimal_dark_blacker_alt) !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
@@ -1833,15 +1833,15 @@ html.client_chat_frame .popup_chat_frame {
     background: var(--minimal_dark_blacker_alt) !important;
 }
 
-._2WfNoLBdfKwyutA6ho4aSH {
+.CVH0kQ-5qJ4- {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.KxAI_M9gWx3OnKSshHOs6.online .SVGIcon_MobilePhone path {
+.da-aiolTzeA-.online .SVGIcon_MobilePhone path {
     fill: #f7a24b !important;
 }
 
-.online ._3xUpb5DWXPFNcHHIcv-9pe {
+.online .EeWmhKXgAF8- {
     border-radius: var(--minimal_dark_corner) !important;
     width: 30px !important;
     height: 30px !important;
@@ -1853,7 +1853,7 @@ html.client_chat_frame .popup_chat_frame {
 	display: contents !important;
 }
 
-.ingame ._3xUpb5DWXPFNcHHIcv-9pe {
+:is(.ingame,.KyChXFxK0cQ-) .EeWmhKXgAF8- {
     border-radius: var(--minimal_dark_corner) !important;
     width: 30px !important;
     height: 30px !important;
@@ -1865,7 +1865,7 @@ html.client_chat_frame .popup_chat_frame {
 	display: contents !important;
 }
 
-.awayOrSnooze ._3xUpb5DWXPFNcHHIcv-9pe {
+.awayOrSnooze .EeWmhKXgAF8- {
     border-radius: var(--minimal_dark_corner) !important;
     width: 30px !important;
     height: 30px !important;
@@ -1878,7 +1878,7 @@ html.client_chat_frame .popup_chat_frame {
 	display: contents !important;
 }
 
-.offline ._3xUpb5DWXPFNcHHIcv-9pe {
+.offline .EeWmhKXgAF8- {
     border-radius: var(--minimal_dark_corner) !important;
     width: 30px !important;
     height: 30px !important;
@@ -1890,37 +1890,37 @@ html.client_chat_frame .popup_chat_frame {
     display: contents !important;
 }
 
-.nibodjvvrm86uCfnnAn4g.Medium {
+.smhvevvCFp8-:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-) {
     height: 32px !important;
     width: 32px !important;
 }
 
-.nibodjvvrm86uCfnnAn4g {
+.smhvevvCFp8- {
     height: 33px !important;
     width: 33px !important;
 }
 
-.nibodjvvrm86uCfnnAn4g.X-Large {
+.smhvevvCFp8-.X-Large {
     height: 92px !important;
     width: 92px !important;
 }
 
-._3qYm9oxf8MdyvQDJgbfCrF:hover {
+.BSurIEbLTEY-:hover {
     background-color: var(--minimal_dark_black) !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._3qYm9oxf8MdyvQDJgbfCrF ._10OzYaCdn7cgVMec9ozEJG {
+.BSurIEbLTEY- .annOJrdexyI- {
     background: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.ingame.awayOrSnooze ._2Ri005Wg_uXDTa71kdRbcN {
+:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .KzNkmPbkAaI- {
     color: #f7a24b !important;
 }
 
-._1JXI4j2_xSpVK1YjyEuebr:hover .SVGIcon_X_Line line {
+.f4-Y24cYh0c-:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_red2) !important;
 }
 
@@ -1928,11 +1928,11 @@ html.client_chat_frame .popup_chat_frame {
     background: var(--minimal_dark_color) !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._3CZcHyWskP9Hc5t7AOo75A {
+.vOGePKVOcl4- .W9WrG6H-58k- {
     height: auto !important;
 }
 
-._3h-QRJGxnVOIExtHD1R0f2 {
+.SZjygYPGg9E- {
     border-radius: var(--minimal_dark_corner) !important;
     transform: translate(0px, 0px) !important;
 }
@@ -1945,15 +1945,15 @@ html.client_chat_frame .popup_chat_frame {
     width: auto !important;
 }
 
-.ChatTabContent .avatarHolder .avatarStatus, .friend.quickAccessFriend .avatarHolder .avatarStatus {
+.ChatTabContent :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.ChatTabContent :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.ChatTabContent :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20-, .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     display: none !important;
 }
 
-.nibodjvvrm86uCfnnAn4g ._3xUpb5DWXPFNcHHIcv-9pe.right, .nibodjvvrm86uCfnnAn4g ._3xUpb5DWXPFNcHHIcv-9pe.bottom {
+.smhvevvCFp8- .EeWmhKXgAF8-:is(.right,.O2Vg9rmPwSE-), .smhvevvCFp8- .EeWmhKXgAF8-.bottom {
     /* display: none !important; */
 }
 
-.currentUserContainer .nOdcT-MoOaXGePXLyPe0H {
+.currentUserContainer .DiM-YEuAiRQ- {
     font-size: 14px;
 }
 
@@ -1967,7 +1967,7 @@ html.client_chat_frame .popup_chat_frame {
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
 
-._1xTATKELHR-lRS_s3A4yzd ._7-U6jtoeGvesTm7JFGH0- .A0XYrZMFUpzFpMU7qBrhJ {
+.vOGePKVOcl4- .IdfuZLuribQ- .DCC9W4izxl0- {
     border-radius: var(--minimal_dark_corner) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 }
@@ -1981,7 +1981,7 @@ html.client_chat_frame .popup_chat_frame {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.Dialog_EditNickName .friend.online .DialogTextInputBase, .Dialog_ChangePersonaName .friend.online .DialogTextInputBase {
+.Dialog_EditNickName .friend.online .DialogTextInputBase,.Dialog_EditNickName .friend.online .YyJ0uMc319A-, .Dialog_ChangePersonaName .friend.online .DialogTextInputBase,.Dialog_ChangePersonaName .friend.online .YyJ0uMc319A- {
     color: var(--minimal_dark_color) !important;
 }
 
@@ -1989,7 +1989,7 @@ html.client_chat_frame .popup_chat_frame {
     color: var(--minimal_dark_installed_games) !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1tN7mH20YhTaXLqtoW2hR- {
+.K9JQ7xwkbew- .s9cUDOODj0Y- {
     background: var(--minimal_dark_blacker_alt) !important;
     color: var(--minimal_dark_less_white) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
@@ -2001,17 +2001,17 @@ html.client_chat_frame .popup_chat_frame {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1tN7mH20YhTaXLqtoW2hR- ._2sIHGS_555xUrHvjOwV0Y2 {
+.K9JQ7xwkbew- .s9cUDOODj0Y- .dIWa8VdNpmA- {
     letter-spacing: 0px !important;
 	font-size: 11px;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1tN7mH20YhTaXLqtoW2hR- ._3voPlg-2HzAUhuCyVhXm_D {
+.K9JQ7xwkbew- .s9cUDOODj0Y- .pL-kfo1N3aI- {
     margin-right: 14px !important;
 	transition: .25s ease-out !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1tN7mH20YhTaXLqtoW2hR-:hover {
+.K9JQ7xwkbew- .s9cUDOODj0Y-:hover {
     color: var(--minimal_dark_color) !important;
     transition: background .25s ease-out !important;
     background: linear-gradient(180deg, rgba(26,26,26,.25) -50%, rgba(12, 12, 12, 1) 100%) !important;
@@ -2020,13 +2020,13 @@ html.client_chat_frame .popup_chat_frame {
     transition: .25s ease-out !important;
 }
 
-.currentUserAvatar .avatarHolder.Medium {
+.currentUserAvatar .avatarHolder:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-),.currentUserAvatar .smhvevvCFp8-:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-) {
     width: 48px !important;
     height: 48px !important;
     margin-right: 6px !important;
 }
 
-.speaker.ingame .speakerStatus {
+.speaker:is(.ingame,.KyChXFxK0cQ-) .speakerStatus {
     width: 30px !important;
     height: 30px !important;
     background-color: transparent !important;
@@ -2078,7 +2078,7 @@ html.client_chat_frame .popup_chat_frame {
 	color: #6dcff6 !important;
 }
 
-.friend.ingame .playerNameQuickAccessContainer {
+.friend:is(.ingame,.KyChXFxK0cQ-) .playerNameQuickAccessContainer {
     opacity: .75 !important;
 	color: #9aff23 !important;
 }
@@ -2103,31 +2103,31 @@ html.client_chat_frame .popup_chat_frame {
     /* margin-top: -2px !important; */
 }
 
-.quickAccessFriends .favoriteElement:hover .friend .playerName {
+.quickAccessFriends .favoriteElement:hover .friend .playerName,.quickAccessFriends .favoriteElement:hover .friend .DiM-YEuAiRQ- {
     color: var(--minimal_dark_installed_games) !important;
 }
 
-.quickAccessFriends .favoriteElement:hover .online .playerName {
+.quickAccessFriends .favoriteElement:hover .online .playerName,.quickAccessFriends .favoriteElement:hover .online .DiM-YEuAiRQ- {
     color: #6dcff6 !important;
 	filter: brightness(1.25) !important;
 }
 
-.quickAccessFriends .favoriteElement:hover .ingame .playerName {
+.quickAccessFriends .favoriteElement:hover :is(.ingame,.KyChXFxK0cQ-) .playerName,.quickAccessFriends .favoriteElement:hover :is(.ingame,.KyChXFxK0cQ-) .DiM-YEuAiRQ- {
     color: #9aff23 !important;
 	filter: brightness(1.25) !important;
 }
 
-.quickAccessFriends .favoriteElement:hover .awayOrSnooze .playerName {
+.quickAccessFriends .favoriteElement:hover .awayOrSnooze .playerName,.quickAccessFriends .favoriteElement:hover .awayOrSnooze .DiM-YEuAiRQ- {
     color: #f7a24b !important;
 	filter: brightness(1.25) !important;
 }
 
-.quickAccessFriends .favoriteElement:hover .offline .playerName {
+.quickAccessFriends .favoriteElement:hover .offline .playerName,.quickAccessFriends .favoriteElement:hover .offline .DiM-YEuAiRQ- {
     color: white !important;
 	filter: brightness(1.25) !important;
 }
 
-.xSTLmzylFJdIfak7ZdhuA {
+.WGEaJmueUJc- {
     background: var(--minimal_dark_blacker_alt) !important;
 }
 
@@ -2158,33 +2158,33 @@ html.client_chat_frame .popup_chat_frame {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._1osHa9KHOmdCDNrA232z4N {
+.doqBDS-zTtg- {
     background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 25%, rgba(0, 0, 0, 0) 100%);
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._2OoTJwlWvzvAysWOOEQaXS {
+.DHv28C3kLqY- {
     background: linear-gradient(to top, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 25%, rgba(0, 0, 0, 0) 100%);
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.currentUserContainer ._3sxE7F1LV2IcSX68YsH9dI {
+.currentUserContainer ._9lhfreYH7b4- {
     margin-top: 6px !important;
     white-space: nowrap !important;
 }
 
-._18bmBH7zyngCgHtgY3IEL_ {
+.BuOf-FVyBVY- {
     background-color: var(--minimal_dark_blacker_alt) !important;
 }
 
-._3t-tVOpu2n074cjZsygYfm .hL2FPh5NpOjzuylSWv4GY {
+._4HFTHtG6xpI- .HJzZbnpbfhw- {
     background: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
     transition: .25s ease-out !important;
 }
 
-._3t-tVOpu2n074cjZsygYfm .hL2FPh5NpOjzuylSWv4GY:hover {
+._4HFTHtG6xpI- .HJzZbnpbfhw-:hover {
     background: var(--minimal_dark_color) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
@@ -2193,11 +2193,11 @@ html.client_chat_frame .popup_chat_frame {
 	color: white !important;
 }
 
-._3t-tVOpu2n074cjZsygYfm ._2MByvWz7Ec6CRwKDWFmHrS {
+._4HFTHtG6xpI- .rgqqPbUVI54- {
     color: var(--minimal_dark_red2) !important;
 }
 
-._3t-tVOpu2n074cjZsygYfm .rORRrCcMO9z86bopxDvrH {
+._4HFTHtG6xpI- .h6xAtUF-QSo- {
     color: var(--minimal_dark_redsettings) !important;
     text-align: center !important;
 }
@@ -2206,28 +2206,28 @@ html.client_chat_frame .popup_chat_frame {
     stroke: var(--minimal_dark_color) !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1u3O6b4coM67TPrM0e-lN6 {
+.K9JQ7xwkbew- .AqENH2z-i3A- {
     background: var(--minimal_dark_blacker_alt) !important;
     border-bottom: 1px solid var(--minimal_dark_be_grey) !important;
 	box-shadow: none !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1u3O6b4coM67TPrM0e-lN6 ._3sgj23BemKViTVqwcKSU9G {
+.K9JQ7xwkbew- .AqENH2z-i3A- .-H3h9D08feA- {
     color: var(--minimal_dark_color) !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1u3O6b4coM67TPrM0e-lN6 ._3O7zSIxFPCfDxrCf7T8fGM {
+.K9JQ7xwkbew- .AqENH2z-i3A- .zCeFvxUdJtg- {
     display: none !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1u3O6b4coM67TPrM0e-lN6 ._1m0afeRW-Gr5ZDK4viq3SY {
+.K9JQ7xwkbew- .AqENH2z-i3A- ._92eLF8L3Ci0- {
     border-radius: var(--minimal_dark_corner) !important;
     background-color: var(--minimal_dark_blacker_alt) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 	transition: .25s ease-out !important;
 }
 
-._14S4rlGAAqfqW6lMKYB2GM ._1u3O6b4coM67TPrM0e-lN6 ._1m0afeRW-Gr5ZDK4viq3SY:hover {
+.K9JQ7xwkbew- .AqENH2z-i3A- ._92eLF8L3Ci0-:hover {
     border-radius: var(--minimal_dark_corner) !important;
     background-color: var(--minimal_dark_blacker_alt) !important;
     border: 1px solid var(--minimal_dark_color) !important;
@@ -2275,15 +2275,15 @@ html.client_chat_frame .popup_chat_frame {
     height: auto !important;
 }
 
-.Destructive .ModalPosition_TopBar {
+:is(.Destructive,.POMfRmARNdU-) .ModalPosition_TopBar {
     background: linear-gradient(to right, #00000000, var(--minimal_dark_red2), #00000000) !important;
 }
 
-.friendsui-container .DialogHeader {
+.friendsui-container .DialogHeader,.friendsui-container .ewSMuqCjjYs-,.friendsui-container .Ql6qd2PS0Us-,.friendsui-container .nADIpgMXaVQ-,.friendsui-container .e--7R3EV4LE-,.friendsui-container .M-aCzZG4VqI-,.friendsui-container .tlFgqgPT5b8-,.friendsui-container .ixY-Rmmeldk-,.friendsui-container .zDus6mzAxiA- {
     color: var(--minimal_dark_red2) !important;
 }
 
-button.DialogButton::before {
+button.DialogButton::before,button.v23YCbae3-M-::before,button._1DdCapSLcLM-::before {
     box-shadow: none !important;
 }
 
@@ -2318,13 +2318,13 @@ button.DialogButton::before {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.ModalPosition_Dismiss .closeButton .SVGIcon_X_Line line {
+.ModalPosition_Dismiss .closeButton :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: var(--minimal_dark_topgrey) !important;
     stroke-width: 24px;
     transform: translate(18px, 10px) scale(.9) !important;
 }
 
-.ModalPosition_Dismiss .closeButton:hover .SVGIcon_X_Line line {
+.ModalPosition_Dismiss .closeButton:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: #fff !important;
 }
 
@@ -2347,18 +2347,18 @@ button.DialogButton::before {
     color: var(--minimal_dark_color) !important;
 }
 
-.friend.quickAccessFriend .avatarHolder {
+.friend.quickAccessFriend .avatarHolder,.friend.quickAccessFriend .smhvevvCFp8- {
     width: 50px !important;
 	border-radius: var(--minimal_dark_corner) !important;
 }
 
-.nibodjvvrm86uCfnnAn4g .X_mJE4BYV5StDPwZhSiAu {
+.smhvevvCFp8- ._2KbeoaNSkCU- {
     /* transform: scale(1.1) translate(0px, 2px) !important; */
     transform: scale(1.2) translate(0px, 0px) !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.currentUserAvatar img._3fM0F85j3aWVzr4RJM9-eu {
+.currentUserAvatar img.I42isOrglng- {
     transform: scale(1) translate(0px, 0px) !important;
 }
 
@@ -2483,17 +2483,17 @@ button.DialogButton::before {
     background-color: var(--minimal_dark_blacker) !important;
 }
 
-.UA15KlVbtDSJkqSpIAMIN {
+.Peoo7SZxxBg- {
     background-color: var(--minimal_dark_blacker) !important;
     border: 1px solid var(--minimal_dark_be_grey) !important;
 	border-radius: var(--minimal_dark_corner) !important;
 }
 
-svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
+svg.NGsh1AjXLo4-.kN0A-xDKcF0- path {
     fill: #ffe600 !important;
 }
 
-._2FJUPOjT7afeB0125mqdQt {
+.NGsh1AjXLo4- {
     stroke: transparent !important;
 }
 
@@ -2505,27 +2505,27 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     transform: scale(1) translate(0px, -1px) !important;
 }
 
-.nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.online.awayOrSnooze .X_mJE4BYV5StDPwZhSiAu ._3fM0F85j3aWVzr4RJM9-eu {
+.smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-).online.awayOrSnooze ._2KbeoaNSkCU- .I42isOrglng- {
     transform: scale(1) translate(0px, 0px) !important;
     transition: .25s ease-out !important;
 }
 
-.friend.online.friendStatusHover.Panel.Focusable .X_mJE4BYV5StDPwZhSiAu ._3fM0F85j3aWVzr4RJM9-eu {
+.friend.online.friendStatusHover.Panel.Focusable ._2KbeoaNSkCU- .I42isOrglng- {
     /* transform: scale(.92) translate(-1px, 2px) !important; */
 	transition: .25s ease-out !important;
 }
 
-.friend.online.friendStatusHover.Panel.Focusable:hover .X_mJE4BYV5StDPwZhSiAu ._3fM0F85j3aWVzr4RJM9-eu {
+.friend.online.friendStatusHover.Panel.Focusable:hover ._2KbeoaNSkCU- .I42isOrglng- {
     transform: scale(1) translate(0px, 0px);
 	transition: .25s ease-out !important;
 }
 
-.friend.offline:hover .avatarHolder img.avatar, .friend.online:hover .avatarHolder img.avatar, .friend.ingame:hover .avatarHolder img.avatar, .friend.ingame.awayOrSnooze:hover .avatarHolder img.avatar, .friend.online.awayOrSnooze:hover .avatarHolder img.avatar, .friend.awayOrSnooze:hover .avatarHolder img.avatar {
+.friend.offline:hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend.offline:hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E-, .friend.online:hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend.online:hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E-, .friend:is(.ingame,.KyChXFxK0cQ-):hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend:is(.ingame,.KyChXFxK0cQ-):hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E-, .friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E-, .friend.online.awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend.online.awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E-, .friend.awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.friend.awayOrSnooze:hover :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E- {
     transform: scale(1) translate(0px, 0px);
     transition: .25s ease-out !important;
 }
 
-.nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.ingame .X_mJE4BYV5StDPwZhSiAu.avatarFrame {
+.smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) {
     transform: scale(1.09) translate(-1px, 2px) !important;
 }
 
@@ -2550,7 +2550,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.currentUserAvatar .nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.ingame .X_mJE4BYV5StDPwZhSiAu.avatarFrame img._3fM0F85j3aWVzr4RJM9-eu {
+.currentUserAvatar .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) img.I42isOrglng- {
     transform: scale(1.09) translate(1px, -2px) !important;
 }
 
@@ -2645,7 +2645,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.emptyChannelNotice.Visible {
+.emptyChannelNotice:is(.Visible,.dAU4futuFkM-,.qvzarh029jY-,.KmcBTbidjuY-,.DUaxJY8QdeA-,.cMoh6J9Ag4k-,.uALx1rZZEbE-,.MsPeYVInjso-,._8eea1CbdLuQ-,.UrJG3AMUk30-,.oMWDP2EZGiQ-,._1dSgBLXeIO4-,.ShOfIuwRRoo-,.kzN0F8Ep6CE-,.xeq5l-yLSvU-,.vwNa3oS70pw-,._1ws255NacrQ-,.lscFlVVPwOY-,.-LvYPPv53Yw-,.Q-Ikm9aXlIY-,.LKIGV2BE1j0-,.hfDrOj1mFXU-,.LjXhiCGTyOY-,.JSJnzULAMjE-,.ceAsvWIygUQ-,.I4x3jLhCbw0-,._1Uk08Y71bw4-) {
     height: auto !important;
 }
 
@@ -2693,7 +2693,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     color: var(--minimal_dark_color) !important;
 }
 
-.chatRoomVoiceChannel:not(.ActiveVoiceChannel):hover .chatRoomVoiceChannelNameContainer .chatRoomVoiceChannelIcon svg.SVGIcon_Button.SVGIcon_VoiceRoom path {
+.chatRoomVoiceChannel:not(.ActiveVoiceChannel):hover .chatRoomVoiceChannelNameContainer .chatRoomVoiceChannelIcon svg:is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_VoiceRoom path {
     fill: var(--minimal_dark_color) !important;
 }
 
@@ -2721,24 +2721,24 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     padding-right: 16px !important;
 }
 
-._1QU3cLCGXCmYTUvjYiqqz6 {
+.CTubiAgon4c- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
     border-radius: var(--minimal_dark_corner) !important;
     background: rgb(18 18 18 / 40%) !important;
     backdrop-filter: blur(8px) !important;
 }
 
-.vquL9mspYzz2tBtxrzqw9.boNOGnexLhWO9Nd0e6-0A {
+._4Y5F2iyNmd4-.xFTxNDMXZvw- {
     background-color: rgb(18 18 18 / 40%) !important;
     backdrop-filter: blur(8px) !important;
     padding-left: 30px;
 }
 
-.vquL9mspYzz2tBtxrzqw9._3O0sMruBIaruOmKJLJre-J.boNOGnexLhWO9Nd0e6-0A {
+._4Y5F2iyNmd4-._7zJSazZLpTI-.xFTxNDMXZvw- {
     transition: .25s ease-out !important;
 }
 
-.vquL9mspYzz2tBtxrzqw9._3O0sMruBIaruOmKJLJre-J.boNOGnexLhWO9Nd0e6-0A:hover {
+._4Y5F2iyNmd4-._7zJSazZLpTI-.xFTxNDMXZvw-:hover {
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
     background: transparent !important;
@@ -2758,47 +2758,47 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 
 /* context menu */
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     transition: .25s ease-out !important;
 	border-bottom-left-radius: var(--minimal_dark_corner) !important;
 	border-bottom-right-radius: var(--minimal_dark_corner) !important;
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-) {
     background: var(--minimal_dark_be_grey);
     transition: .25s ease-out !important;
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled:hover {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-):hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-) {
     background: var(--minimal_dark_be_grey);
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:first-child {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):first-child {
     transition: .25s ease-out !important;
 	/* border-top-left-radius: var(--minimal_dark_corner) !important; */
 	/* border-top-right-radius: var(--minimal_dark_corner) !important; */
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:first-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):first-child:hover {
     background: var(--minimal_dark_blacker) !important;
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
@@ -2806,13 +2806,13 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	/* border-top-right-radius: var(--minimal_dark_corner) !important; */
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child {
     transition: .25s ease-out !important;
 	/* border-bottom-left-radius: var(--minimal_dark_corner) !important; */
 	/* border-bottom-right-radius: var(--minimal_dark_corner) !important; */
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.n2n5yuvfD-s-.friendsContextMenu .contextMenuSectionContent .contextMenuGameOptions._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
@@ -2820,7 +2820,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	/* border-bottom-right-radius: var(--minimal_dark_corner) !important; */
 }
 
-.contextMenuGameTitle.contextMenuUnselectable._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem.disabled:hover .contextMenuGameTitleBlurCropContainer .contextMenuGameItem span.contextMenuGameName {
+.contextMenuGameTitle.contextMenuUnselectable._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):is(.disabled,._4X5-n9MaD8g-):hover .contextMenuGameTitleBlurCropContainer .contextMenuGameItem span.contextMenuGameName {
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
@@ -2845,7 +2845,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	/* border-top-right-radius: var(--minimal_dark_corner) !important; */
 /* } */
 
-._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child:hover {
+.vBujnFG7jC4- .n2n5yuvfD-s- ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child:hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
@@ -2853,36 +2853,36 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	border-bottom-right-radius: var(--minimal_dark_corner) !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-), .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-) {
     background: var(--minimal_dark_be_grey);
     color: var(--minimal_dark_less_white) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover, .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover {
     background: var(--minimal_dark_blacker);
     color: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu, ._2yAm5LY_eu-Vg_52l0HFlM ._2EstNjFIIZm_WUSKm5Wt7n ._2RlEO6dx1vo3OB7EFJnzDi._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
+.n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover svg:is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_DownArrowContextMenu, .vBujnFG7jC4- .n2n5yuvfD-s- ._14S4-KzfcFY-._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover svg:is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_DownArrowContextMenu {
     fill: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
-._2EstNjFIIZm_WUSKm5Wt7n.friendsContextMenu ._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:hover ._114nFoGF7tZ4PpremDP2w0 svg.SVGIcon_Button.SVGIcon_DownArrowContextMenu {
+.n2n5yuvfD-s-.friendsContextMenu ._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):hover .NAZVjigYLJU- svg:is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_DownArrowContextMenu {
     fill: var(--minimal_dark_color) !important;
     transition: .25s ease-out !important;
 }
 
 /* end context menu */
 
-._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:nth-of-type(1) {
+._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):nth-of-type(1) {
     border-top-left-radius: var(--minimal_dark_corner) !important;
     border-top-right-radius: var(--minimal_dark_corner) !important;
 }
 
-._1n7Wloe5jZ6fSuvV18NNWI.contextMenuItem:last-child {
+._76JQCA2LSJ0-:is(.contextMenuItem,.O19fZ13-A5w-,._76JQCA2LSJ0-):last-child {
     border-bottom-left-radius: var(--minimal_dark_corner) !important;
     border-bottom-right-radius: var(--minimal_dark_corner) !important;
 }
@@ -2911,11 +2911,11 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     color: var(--minimal_dark_topgrey1) !important;
 }
 
-._2gBKQXiTBLjeVVaqvc5QVh svg.SVGIcon_Button.SVGIcon_Hidden {
+.RUAwoGhbIvU- svg:is(.SVGIcon_Button,.-eVfE6paXhA-).SVGIcon_Hidden {
     visibility: hidden !important;
 }
 
-.currentUserContainer.ingame .labelHolder.ingame ._2gBKQXiTBLjeVVaqvc5QVh {
+.currentUserContainer:is(.ingame,.KyChXFxK0cQ-) .labelHolder:is(.ingame,.KyChXFxK0cQ-) .RUAwoGhbIvU- {
     content: "" !important;
     -webkit-mask-image: url(data:image/png;base64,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) !important;
     background-color: #91c257 !important;
@@ -2926,7 +2926,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	width: 17px !important;
 }
 
-.currentUserContainer.ingame.awayOrSnooze .labelHolder.ingame.awayOrSnooze ._2gBKQXiTBLjeVVaqvc5QVh {
+.currentUserContainer:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .labelHolder:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .RUAwoGhbIvU- {
     content: "" !important;
     -webkit-mask-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAAFwElEQVR4nO2daYgcRRTHf5tjJ0o8YoIhUTcei643nhjRIFEQDSIqKuIVIfFIvuaDCipRjPG+8Y4a7wMMIvEIi2iIIuIHr6CCENmsRzRxvYgb3W2p5Q0scbq6Z+b1VM32+8GDZaa7jn/X1PHqVS8YhmEYhmEYhmEYjVIBbgd+Af4EHgJ2aDg1o27xVwPJdvZwfckYmuI7+72hFA0V8Z0N5E/K0Bbf2V11p2qoib9arjOU6QRezxD/LWCSdsYGJn5ITPyAlFL8nYG5wJXAcuAl4EPgW6Af2AL8CwzJ3z/Kd+uAF2VVuhg4EdipiXKUZsCdASwAngK+FGETJXNpfQWsBC4Cpucs05gX/yDgeuBjYFhR8Cxzed1RVvGdg+pcYE2LRR9t7wOTy9bn7wHcA/wRSPRErBfYsUwtf29xzf4dWPikbOK7n/gtTQrfD7wGLAMWAqcA+8uvaQowXvLaBZgmY8pJwGWS9yrg+7KJ3yEzjf4GBP8JWAGcB+ylWKaujM2RPOJ/0Q7iu6nkm3WKvgW4FzgeGBegzHnEr5pbi0wlUs6R7bi8wq8FLgw8k6hH/Kq5Lu10IqJTtt7yVuAdYE7oQtOY+KPtPmBC6ErsLnPqPAX+SLoZxoD4idgamQwE4XBgQ45C/gDMD9S/NzPbuRz4NUf9vgYOoMUcl7Nwz8oUMRYqdU41Z8o0OM9E4phWVWKO7Pb7CrRZppIxUWlinn8+8FvGva5BHlt0Jdwi56+Mgnwi8+6YqCgssnqA9RlpDBT5EA6VDHwFeCFjtdnM4u5IYAnwCvCp/OwHZYVbadEK1+0rvJrjIbjxUZU9gb6MjJeKUJpMAa4FvknJM4R7oUPCTXxpbqhjzyGXT+czT2bD0jI1mST7BL6xJrRvZ2lG2uu0XBdPZ4i/CF2O9rT4WMSvsiQjD6ddU8zPyMB1D5oskH69HcSvcmNGXpc2mnCPhFmnJfwgulydY4dMQ/xEucvskL1m36Dc1Uiiaz2JvjHKF6/B4hyiaYlf7Trd/oKmP6w3w2VR1wRloSex75RdsifniIDQFL9q25SdgrsBGz355R4rp8scO63QsxULPU3ieVotftXcptGuivWZ62lMm/M67h7xFPg6dHkioPhVe1S5Tss9ed2WdfO+0srTtuRcX6fFYRmDbivETyS67kDFenV61k1bgVm+m1ek3Dik3PU4no9A/Ko9p1y3uZ683IypJt3AP0UtKGr0/YORiJ9I5IYrkyZpbuxtEtXxP+703OC6Jk0WRSR+InaVch27PSE5N9Wq2KaUi11QlTarauTznkK4YDPmyqTNYyl5bdo+GOFizwDlHTQaZHNELT8Rc1NvbQ72TDQuGX3huykXuRanzfQIxU/E3BakNm97gntHmCotvdZFRcS/zI5U/AQ4oYD6npaS12B1vzyt++krKJLh1EjFT4B5BdR3vGd8vcBd8HKLvJ1VzoxU/ESi+4rg8ZT83FGqkbidWl+6lloEsyIVPymwzvM8YY41nWEDym6HvFQCiu/sqALrNZD2AG6t8cXNBRUkZvGH5WRmUdTS2Z1hGAkwXSZd0Ub5UHOzpR3ET+SIa5FMkKOzbkD+WRp5q3UOssJNArml24JKBC2/amdQMioRie+6hYmUiFi6nUTMBYGVhphafiKOQc194aiJreUnwBWUhNhafiLxOrGc3Cmd+H2aEcztLn5vjvgg7c2XQygB9QTK9mRElmmZW/EfQQloJEp5BvBBgeK79xLtQwloJkR8okTgab5dZVD8XdG/60EDrfj8buCZJl9dNiSbHq57KwVFHI7oAm4APq9D+PVyhGg/SkQrTqbMBM4CrgEekIi9lbJ96j47u6DIhugZk+9YaxdM/ICY+AEx8QNi4gfExA+IiR8QEz8gJn5AxswbZduV+038cIzLeEWZid+CB+AOF5v4AXnSxA/LZHkIW+WfL9xt4odB+4V8hmEYhmEYhmEQhP8AlvodDGpMdSkAAAAASUVORK5CYII=) !important;
     background-color: orange !important;
@@ -2937,7 +2937,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	width: 17px !important;
 }
 
-.currentUserContainer.offline .labelHolder.offline ._2gBKQXiTBLjeVVaqvc5QVh {
+.currentUserContainer.offline .labelHolder.offline .RUAwoGhbIvU- {
     content: "" !important;
     -webkit-mask-image: url(data:image/png;base64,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) !important;
     background-color: orange !important;
@@ -2952,11 +2952,11 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     stroke: #6dcff6 !important;
 }
 
-.ingame .SVGIcon_DoNotDisturb circle, .ingame .SVGIcon_DoNotDisturb line {
+:is(.ingame,.KyChXFxK0cQ-) .SVGIcon_DoNotDisturb circle, :is(.ingame,.KyChXFxK0cQ-) .SVGIcon_DoNotDisturb line {
     stroke: #e3ffc2 !important;
 }
 
-.ingame.awayOrSnooze .SVGIcon_DoNotDisturb circle, .ingame.awayOrSnooze .SVGIcon_DoNotDisturb line {
+:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .SVGIcon_DoNotDisturb circle, :is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .SVGIcon_DoNotDisturb line {
     stroke: #e3ffc2 !important;
 }
 
@@ -2968,11 +2968,11 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     fill: orange !important;
 }
 
-.KxAI_M9gWx3OnKSshHOs6.ingame .SVGIcon_SteamDeck path, .KxAI_M9gWx3OnKSshHOs6.ingame .SVGIcon_VRIcon path, .KxAI_M9gWx3OnKSshHOs6.ingame .SVGIcon_MobilePhone path, .KxAI_M9gWx3OnKSshHOs6.ingame .SVGIcon_BigPicture path {
+.da-aiolTzeA-:is(.ingame,.KyChXFxK0cQ-) .SVGIcon_SteamDeck path, .da-aiolTzeA-:is(.ingame,.KyChXFxK0cQ-) .SVGIcon_VRIcon path, .da-aiolTzeA-:is(.ingame,.KyChXFxK0cQ-) .SVGIcon_MobilePhone path, .da-aiolTzeA-:is(.ingame,.KyChXFxK0cQ-) .SVGIcon_BigPicture path {
     fill: #e3ffc2 !important;
 }
 
-:not(.friendInviteContainer) .ingame.awayOrSnooze .ContextMenuButton .SVGIcon_DownArrowContextMenu {
+:not(.friendInviteContainer) :is(.ingame,.KyChXFxK0cQ-).awayOrSnooze .ContextMenuButton .SVGIcon_DownArrowContextMenu {
     fill: #e3ffc2 !important;
 }
 
@@ -2985,27 +2985,27 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     color: var(--minimal_dark_color) !important;
 }
 
-._1j7MD3GYqBmikQYiNjV7C1 {
+.v4-xRf0pGs4- {
     background-color: transparent !important;
     border: 1px solid rgb(243, 76, 43) !important;
     margin: 10px !important;
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-._1j7MD3GYqBmikQYiNjV7C1 ._2HMEtuBquAv7lhvWzDIrKk._1sXLWlTLy9ViGQAs3kluPT svg line, ._1j7MD3GYqBmikQYiNjV7C1 ._2HMEtuBquAv7lhvWzDIrKk._1sXLWlTLy9ViGQAs3kluPT svg path {
+.v4-xRf0pGs4- .A5B3PzNv4zs-._1sXLWlTLy9ViGQAs3kluPT svg line, .v4-xRf0pGs4- .A5B3PzNv4zs-._1sXLWlTLy9ViGQAs3kluPT svg path {
     stroke: rgb(243, 76, 43) !important;
 }
 
-._1j7MD3GYqBmikQYiNjV7C1 ._2UM7t1Wo4_BXddyfRbYcFu {
+.v4-xRf0pGs4- .zpXsJz3bDAw- {
     color: rgb(243, 76, 43) !important;
 }
 
-.RD2MZ5ZsWy91rWuHd1ypk:hover .SVGIcon_X_Line line, .RD2MZ5ZsWy91rWuHd1ypk:focus .SVGIcon_X_Line line {
+.pSHOk1-C47g-:hover :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line, .pSHOk1-C47g-:focus :is(.SVGIcon_X_Line,.NjtHVWI4a6c-) line {
     stroke: rgb(243, 76, 43) !important;
 }
 
 /* compact view */
-.CompactFriendsList .friend .avatarHolder .avatarStatus {
+.CompactFriendsList .friend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.CompactFriendsList .friend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.CompactFriendsList .friend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     /* display: none !important; */
     display: flex !important;
     width: 0px !important;
@@ -3013,35 +3013,35 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     transform: translate(3px, 8px) !important;
 }
 
-.compactView .socialListTab {
+:is(.compactView,.ne8a3CldZh4-) .socialListTab {
     height: 32px !important;
 }
 
-.compactView .socialInputContainer .inputContainer {
+:is(.compactView,.ne8a3CldZh4-) .socialInputContainer .inputContainer {
     height: 24px !important;
 }
 
-.chatWindow.MultiUserChat.namedGroup.compactView .CompactFriendsList.chatRoomMembers.groupMemberList .nibodjvvrm86uCfnnAn4g.avatarHolder.avatarHolder.no-drag.Medium {
+.chatWindow.MultiUserChat.namedGroup:is(.compactView,.ne8a3CldZh4-) .CompactFriendsList.chatRoomMembers.groupMemberList .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-):is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-) {
     top: 3px !important;
 }
 
-.chatWindow.MultiUserChat.namedGroup.compactView .CompactFriendsList.chatRoomMembers.groupMemberList ._3xUpb5DWXPFNcHHIcv-9pe.avatarStatus.avatarStatus {
+.chatWindow.MultiUserChat.namedGroup:is(.compactView,.ne8a3CldZh4-) .CompactFriendsList.chatRoomMembers.groupMemberList .EeWmhKXgAF8-:is(.avatarStatus,.EeWmhKXgAF8-,.eaHMkm6mH20-):is(.avatarStatus,.EeWmhKXgAF8-,.eaHMkm6mH20-) {
     transform: translate(-39px, 8px) !important;
 }
 
-.chatWindow.MultiUserChat.namedGroup.compactView .CompactFriendsList.chatRoomMembers.groupMemberList img._3fM0F85j3aWVzr4RJM9-eu {
+.chatWindow.MultiUserChat.namedGroup:is(.compactView,.ne8a3CldZh4-) .CompactFriendsList.chatRoomMembers.groupMemberList img.I42isOrglng- {
     transform: translate(0px, -3px) !important;
 }
 
-.compactView .socialListTab {
+:is(.compactView,.ne8a3CldZh4-) .socialListTab {
     transform: translate(0px, 1px) !important;
 }
 
-.friendlist.compactView .friendListHeaderContainer {
+.friendlist:is(.compactView,.ne8a3CldZh4-) .friendListHeaderContainer {
     height: auto !important;
 }
 
-.compactView .currentUserAvatar .X_mJE4BYV5StDPwZhSiAu ._3fM0F85j3aWVzr4RJM9-eu {
+:is(.compactView,.ne8a3CldZh4-) .currentUserAvatar ._2KbeoaNSkCU- .I42isOrglng- {
     transform: scale(1.18) translate(3px, 3px) !important;
     width: 100% !important;
     height: 100% !important;
@@ -3073,7 +3073,7 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     transition: .25s ease-out !important;
 }
 
-.CompactFriendsList .friend .avatarHolder img.avatar {
+.CompactFriendsList .friend :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.CompactFriendsList .friend :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E- {
     border: 1px solid var(--minimal_dark_be_grey) !important;
     height: 70% !important;
     width: 70% !important;
@@ -3086,12 +3086,12 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     transform: translate(0px, -1px) !important;
 }
 
-.CompactFriendsList.chatRoomMembers.groupMemberList .ChatRoomMemberScrollList_List .friend.ingame:hover{
+.CompactFriendsList.chatRoomMembers.groupMemberList .ChatRoomMemberScrollList_List .friend:is(.ingame,.KyChXFxK0cQ-):hover{
     border: 1px solid rgb(227 255 194 / 40%) !important;
     transition: .25s ease-out !important;
 }
 
-.CompactFriendsList.chatRoomMembers.groupMemberList .ChatRoomMemberScrollList_List .friend.ingame.awayOrSnooze:hover {
+.CompactFriendsList.chatRoomMembers.groupMemberList .ChatRoomMemberScrollList_List .friend:is(.ingame,.KyChXFxK0cQ-).awayOrSnooze:hover {
     border: 1px solid rgb(255 192 76 / 40%) !important;
     transition: .25s ease-out !important;
 }
@@ -3101,11 +3101,11 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     height: 28px !important;
 }
 
-.compactQuickAccess .friend.quickAccessFriend .avatarHolder .avatar, .compactQuickAccess .friend.quickAccessFriend .avatarHolder .avatarStatus {
+.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .avatar,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .SZjygYPGg9E-, .compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     border-radius: var(--minimal_dark_corner) !important;
 }
 
-.compactQuickAccess .friend.ingame.quickAccessFriend {
+.compactQuickAccess .friend:is(.ingame,.KyChXFxK0cQ-).quickAccessFriend {
     border: 1px solid rgb(227 255 194 / 80%) !important;
 	border-radius: var(--minimal_dark_corner) !important;	
 }
@@ -3125,35 +3125,35 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
 	border-radius: var(--minimal_dark_corner) !important;
 }
 
-.quickAccessFriends .favoriteElement:hover .friend .avatarHolder img.avatar /* .friend.offline:hover .avatarHolder img.avatar, .friend.offline.Friend_ContextMenuActive .avatarHolder img.avatar */ {
+.quickAccessFriends .favoriteElement:hover .friend :is(.avatarHolder,.smhvevvCFp8-) img.avatar,.quickAccessFriends .favoriteElement:hover .friend :is(.avatarHolder,.smhvevvCFp8-) img.SZjygYPGg9E- /* .friend.offline:hover .avatarHolder img.avatar, .friend.offline.Friend_ContextMenuActive .avatarHolder img.avatar */ {
     transform: scale(0.9) translate(1px, 0px) !important;
 }
 
-.CompactFriendsList .X_mJE4BYV5StDPwZhSiAu.avatarFrame {
+.CompactFriendsList ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) {
     height: 26px !important;
     width: 26px !important;
     transform: translate(-1px, -2px) !important;
 }
 
-.compactQuickAccess .friend.quickAccessFriend .avatarHolder .avatar, .compactQuickAccess .friend.quickAccessFriend .avatarHolder .avatarStatus {
+.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .avatar,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .SZjygYPGg9E-, .compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .avatarStatus,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .EeWmhKXgAF8-,.compactQuickAccess .friend.quickAccessFriend :is(.avatarHolder,.smhvevvCFp8-) .eaHMkm6mH20- {
     width: 28px !important;
 }
 
-.quickAccessFriends.compactQuickAccess img._3fM0F85j3aWVzr4RJM9-eu.avatarFrameImg {
+.quickAccessFriends.compactQuickAccess img.I42isOrglng-:is(.avatarFrameImg,.I42isOrglng-) {
     width: 100% !important;
     height: 100% !important;
     transform: translate(2px, -1px) !important;
     border-radius: 3px !important;
 }
 
-.compactQuickAccess .favoriteElement:hover img._3fM0F85j3aWVzr4RJM9-eu.avatarFrameImg {
+.compactQuickAccess .favoriteElement:hover img.I42isOrglng-:is(.avatarFrameImg,.I42isOrglng-) {
     width: 100% !important;
     height: 100% !important;
     transform: scale(.9) translate(3px, 0px) !important;
     border-radius: 3px !important;
 }
 
-.FriendsListContent.CompactFriendsList .nibodjvvrm86uCfnnAn4g.avatarHolder.avatarHolder.no-drag.Medium.ingame img._3fM0F85j3aWVzr4RJM9-eu.avatarFrameImg {
+.FriendsListContent.CompactFriendsList .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-):is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) img.I42isOrglng-:is(.avatarFrameImg,.I42isOrglng-) {
     transform: translate(0px, -4px);
 }
 
@@ -3161,60 +3161,60 @@ svg._2FJUPOjT7afeB0125mqdQt._3XfQ_NReAGO_XZ7IQEUNTZ path {
     height: 18px !important;
 }
 
-.CompactFriendsList .friend.ingame, .CompactFriendsList .friendGroup .friend.ingame {
+.CompactFriendsList .friend:is(.ingame,.KyChXFxK0cQ-), .CompactFriendsList .friendGroup .friend:is(.ingame,.KyChXFxK0cQ-) {
     height: 29px !important;
 }
 
-.CompactFriendsList ._4ZTzGZ5TTgFyfw1DcXLXS._1oYSXGjBe7QctQ1ikLpCMm {
+.CompactFriendsList .JT7Tc3-HVD8-.j-7wpj1lnTs- {
     margin-top: -3px;
 }
 
-.CompactFriendsList ._3bbRZyUiK-bfc5Qov6xukI ._2Ri005Wg_uXDTa71kdRbcN {
+.CompactFriendsList .ne8a3CldZh4- .KzNkmPbkAaI- {
     font-size: 10px;
     /* line-height: 10px !important; */
 }
 
-.FriendsListContent.CompactFriendsList .friend.online.friendStatusHover img._3fM0F85j3aWVzr4RJM9-eu.avatarFrameImg {
+.FriendsListContent.CompactFriendsList .friend.online.friendStatusHover img.I42isOrglng-:is(.avatarFrameImg,.I42isOrglng-) {
     transform: scale(1) translate(0px, 0px) !important;
     transition: .25s ease-out !important;
 }
 
-.compactView .DropTarget.quickAccessFriends.compactQuickAccess .nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.online.awayOrSnooze .X_mJE4BYV5StDPwZhSiAu ._3fM0F85j3aWVzr4RJM9-eu {
+:is(.compactView,.ne8a3CldZh4-) :is(.DropTarget,.ysVX-iygbos-,._6SUri2YQhrU-,.P5PsyfpLvYg-,._1Ve-Oi9TvTI-,.Swi9-BHM8rQ-,.xm96-oe7oQc-).quickAccessFriends.compactQuickAccess .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-).online.awayOrSnooze ._2KbeoaNSkCU- .I42isOrglng- {
     transform: scale(1) translate(3px, 0px) !important;
     transition: .25s ease-out !important;
 }
 
-.CompactFriendsList .currentUserAvatar .nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.ingame .X_mJE4BYV5StDPwZhSiAu.avatarFrame img._3fM0F85j3aWVzr4RJM9-eu {
+.CompactFriendsList .currentUserAvatar .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) img.I42isOrglng- {
     transform: scale(1.09) translate(1px, -2px) !important;
 }
 
-.CompactFriendsList .friend.ingame.friendStatusHover.Panel.Focusable:hover .labelHolder {
+.CompactFriendsList .friend:is(.ingame,.KyChXFxK0cQ-).friendStatusHover.Panel.Focusable:hover .labelHolder {
     transform: scale(1) translate(5px, -1px) !important;
     transition: .25s ease-out !important;
 }
 
-.friendlist.compactView .currentUserAvatar .nibodjvvrm86uCfnnAn4g.avatarHolder.no-drag.Medium.ingame .X_mJE4BYV5StDPwZhSiAu.avatarFrame img._3fM0F85j3aWVzr4RJM9-eu {
+.friendlist:is(.compactView,.ne8a3CldZh4-) .currentUserAvatar .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) img.I42isOrglng- {
     transform: scale(1.3) translate(4px, 1px) !important;
 }
 
-.DropTarget.quickAccessFriends.compactQuickAccess.Panel.Focusable .X_mJE4BYV5StDPwZhSiAu.avatarFrame {
+:is(.DropTarget,.ysVX-iygbos-,._6SUri2YQhrU-,.P5PsyfpLvYg-,._1Ve-Oi9TvTI-,.Swi9-BHM8rQ-,.xm96-oe7oQc-).quickAccessFriends.compactQuickAccess.Panel.Focusable ._2KbeoaNSkCU-:is(.avatarFrame,._2KbeoaNSkCU-) {
     transform: scale(.7) translate(-17px, -15px) !important;
 }
 
-.CompactFriendsList .SteamPlayerGroupFooter .SteamPlayerGroupFooterCount, .CompactFriendsList .friend .avatarHolder {
+.CompactFriendsList .SteamPlayerGroupFooter .SteamPlayerGroupFooterCount, .CompactFriendsList .friend .avatarHolder,.CompactFriendsList .friend .smhvevvCFp8- {
     transform: scale(1) translateY(2px) !important;
     /* padding-top: 0px !important; */
 }
 
-.friendlist.compactView .friendsContainer .nibodjvvrm86uCfnnAn4g.avatarHolder.avatarHolder.no-drag.Medium.ingame {
+.friendlist:is(.compactView,.ne8a3CldZh4-) .friendsContainer .smhvevvCFp8-:is(.avatarHolder,.smhvevvCFp8-):is(.avatarHolder,.smhvevvCFp8-).no-drag:is(.Medium,.R1qh-ROZMH0-,.T2XtBp4bjic-,._7GFHzsxC8gc-,._4hIA4CRCrIM-,.BPUdGzLfnOs-,.-n14z-3jG1U-):is(.ingame,.KyChXFxK0cQ-) {
     transform: scale(1) translateY(3px) !important;
 }
 
-.MemberListColumn.MemberListViewCompact.Panel.Focusable img._3h-QRJGxnVOIExtHD1R0f2.avatar {
+.MemberListColumn.MemberListViewCompact.Panel.Focusable img.SZjygYPGg9E-:is(.avatar,.SZjygYPGg9E-) {
     visibility: hidden !important;
 }
 
-.CompactFriendsList.chatRoomMembers.groupMemberList img._3fM0F85j3aWVzr4RJM9-eu {
+.CompactFriendsList.chatRoomMembers.groupMemberList img.I42isOrglng- {
     transform: translate(0px, -1px) !important;
 }
 
