@@ -1421,7 +1421,7 @@ _Vanilla size_ :<br>
 
 ### 📸 Preview :
 
-| <img width="844,5" height="495" alt="mdfs_p" src="https://github.com/user-attachments/assets/790b0e4e-e84b-41a5-b008-ea937edcae87" />  |
+| <img width="844,5" height="495" alt="mdfs_p" src="https://github.com/user-attachments/assets/7282032d-4af2-4fb4-9f6d-4a7d35dcb78c" />  |
 | ------ |
 
 <p align="center">
@@ -1441,11 +1441,15 @@ _Vanilla size_ :<br>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
 </p>
 
-### ✅ Recommended plugin :
+### ✅ Recommended plugins :
 
 | Plugin | Description |
-|---------|-------------|
-| 🔄 [Easy-Restart-Reload-for-Steam](https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam) | Adds Restart and Refresh options to the Steam root menu |
+|--------|-------------|
+| 🔄 [Easy Restart / Reload for Steam](https://github.com/SaiyajinK/Easy-Restart-Reload-for-Steam) | Adds options to restart Steam and reload its interface from the main Steam menu |
+| 🍺 [Brew Hub](https://github.com/madmaxgrey/BrewHub) | Browse and install Millennium themes and plugins directly from Steam |
+| 🌐 [Achievement Translator](https://github.com/SaiyajinK/Achievement-Translator-for-Steam) | Translates achievement names and descriptions into your Steam client’s language |
+| 🏆 [Achievement Manager](https://github.com/madmaxgrey/AchievementManager) | Lets you unlock or lock achievements directly from a game’s Steam Library page |
+| ✏️ [Game Renamer](https://github.com/Inceptofn/Steam-GameRenamer-Plugin) | Lets you change how game titles appear in your Steam Library |
 
 <p align="center">
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -1457,7 +1461,7 @@ _Vanilla size_ :<br>
 |----------|------------------|
 | 🌿 Steam branch | `Stable branch` |
 | 🖥️ Steam UI | `Desktop mode` |
-| 📚 Library display size | `Medium` |
+| 📚 Library display size | `Auto` |
 
 <p align="center">
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
@@ -1480,7 +1484,7 @@ _Vanilla size_ :<br>
 
 | Project / Author | Contribution |
 |------------------|--------------|
-| 🌹 [Rose's Metro for Steam](https://github.com/RoseTheFlower) | Initial theme base and inspiration |
+| 🌹 [Rose's Metro for Steam](https://github.com/RoseTheFlower) | Inspiration behind the creation of Minimal Dark |
 | ⚙️ [SteamClientHomebrew](https://github.com/SteamClientHomebrew/Millennium) | Millennium implementation |
 | 🌑 [Shiina](https://github.com/AikoMidori/steam-dark-mode/blob/master/webkit.css) | Dark webkit base |
 | 🎯 [Icons8](https://icons8.com) | Base64 icons |
@@ -1504,8 +1508,8 @@ _Vanilla size_ :<br>
 
 ### 👤 About :
 
-> Minimal Dark is a modern and highly customizable Steam theme, developed and maintained in my free time.
->
+> Minimal Dark is a modern and highly customizable Steam theme that I developed from scratch using Notepad++ and Steam’s DevTools and maintain in my free time.
+
 > The project has evolved over the years through experimentation, community feedback, and continuous improvements.
 
 <p align="center">
