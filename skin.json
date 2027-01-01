@@ -2261,8 +2261,8 @@
 		
 		"Download state indicator :": {
 		"tab": "Various options (13)",
-		"description": "> Choose whether to display a download state indicator on the topbar download button.\n\n- No indicator : Default appearance.\n- With indicator (full border) : Badge with full border.\n- With indicator (top border only) : Badge with top border only.\n\nNOTE : Select the corresponding option based on your choice for the Hover/active borders topbar option.",
-		"default": "With indicator (full border)",
+		"description": "> Choose whether to display a download state indicator on the topbar download button.\n\n- No indicator : Default appearance.\n- With indicator (full border) : Badge with full border.\n- With indicator (top border only) : Badge with top border only.\n- With red indicator (full border) : Red badge with full border.\n- With red indicator (top border only) : Red badge with top border only\n\nNOTE : Select the corresponding option based on your choice for the Hover/active borders topbar option.",
+		"default": "With red indicator (full border)",
 		"values": {
 			"No indicator": {},
 			"With indicator (full border)": {
@@ -2276,6 +2276,22 @@
 			"With indicator (top border only)": {
 			"TargetCss": {
 			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state_tb.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state.js"
+					}
+				},
+			"With red indicator (full border)": {
+			"TargetCss": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state_red_fb.css"
+					},
+			"TargetJs": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state.js"
+					}
+				},
+			"With red indicator (top border only)": {
+			"TargetCss": {
+			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state_red_tb.css"
 					},
 			"TargetJs": {
 			"affects": ["^Steam$"], "src": "elements/options/various_options/dl_state/dl_state.js"
@@ -2685,7 +2701,7 @@
 	"author": "SaiyajinK",
 	"description": "Highly customizable dark minimalist skin for Steam.",
 	"name": "Minimal Dark",
-	"version": "6.8.5",
+	"version": "7.0.0",
 
 	"github": {
 		"owner": "SaiyajinK",
